@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>EGvillian_yt's daily challenge — Deep-Sea Rare-Answer Game</title>
+  <title>EGvillian_yt's daily challenge — Squillion.ink Knowledge Game</title>
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
@@ -179,4 +179,2728 @@
         <span class="px-3 py-1 rounded-full bg-cyan-400/15 border border-cyan-300/30 text-cyan-300 font-mono-tech text-[11px] uppercase tracking-wider">
           Diver Identification
         </span>
-        <button id="btn-close-username-modal" type="button" class="hidden w
+        <button id="btn-close-username-modal" type="button" class="hidden w-8 h-8 rounded-xl bg-white/5 hover:bg-white/15 text-sky-200 flex items-center justify-center transition cursor-pointer" aria-label="Close modal">
+          ✕
+        </button>
+      </div>
+
+      <h2 class="font-display font-extrabold text-2xl text-white">Set Your In-Game Username</h2>
+      <p class="text-xs sm:text-sm text-sky-200/80 mt-1.5 leading-relaxed">
+        Enter a clean username (3–18 characters: letters, numbers, underscores) for <span class="text-cyan-300 font-semibold">EGvillian_yt's daily challenge</span> &amp; the <span class="text-amber-300 font-semibold">Most depth</span> leaderboard. Inappropriate words are strictly restricted.
+      </p>
+
+      <form id="username-form" class="mt-5 space-y-3" novalidate>
+        <div>
+          <label for="username-input" class="block text-xs font-mono-tech uppercase tracking-wider text-sky-300/80 mb-1.5">
+            In-Game Username
+          </label>
+          <input
+            id="username-input"
+            type="text"
+            maxlength="18"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="e.g. AbyssDiver_99"
+            class="w-full px-4 py-3.5 rounded-2xl bg-slate-950/80 border border-cyan-400/35 focus:border-cyan-300 focus:outline-none text-white font-display font-bold text-base placeholder:text-sky-300/35 transition"
+          />
+          <p id="username-error" class="hidden mt-2 text-xs font-semibold text-rose-300 bg-rose-950/70 border border-rose-400/40 rounded-xl px-3 py-2">
+            Invalid username.
+          </p>
+        </div>
+
+        <button type="submit" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-display font-extrabold text-sm sm:text-base tracking-wide shadow-lg transition cursor-pointer">
+          SAVE USERNAME &amp; DIVE
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- How to Play / Rarity Guide Modal -->
+  <div id="help-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+    <div class="ocean-card-bright rounded-3xl max-w-lg w-full p-6 sm:p-7 pop-in max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between mb-4">
+        <h2 class="font-display font-extrabold text-xl sm:text-2xl text-white">How to Dive</h2>
+        <button id="btn-close-help" type="button" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <div class="space-y-3 text-xs sm:text-sm text-sky-100/90 leading-relaxed">
+        <p>
+          Welcome to <strong class="text-cyan-300">EGvillian_yt's daily challenge</strong>! Every daily challenge features <strong class="text-white">8 rounds</strong>. Instead of guessing the most obvious answer, aim for a valid answer that almost nobody else thinks of!
+        </p>
+        <p>
+          You get strictly <strong class="text-amber-300">1 try per day</strong> on <strong class="text-cyan-200">EGvillian_yt's daily challenge</strong>. New questions unlock every 24 hours at 00:00 UTC and repeat on a 7-day cycle.
+        </p>
+
+        <div class="pt-2 space-y-2">
+          <div class="text-xs font-mono-tech uppercase tracking-wider text-cyan-300">Rarity Depth Tiers (Max 8,000m)</div>
+          <div class="grid grid-cols-1 gap-1.5 text-xs">
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-slate-900/70 border border-slate-500/30">
+              <span class="font-bold text-slate-300">🦠 Plankton (Obvious)</span>
+              <span class="font-mono-tech text-slate-300">+150m (15 pts)</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-sky-950/70 border border-sky-400/30">
+              <span class="font-bold text-sky-300">🐟 Schooler (Common)</span>
+              <span class="font-mono-tech text-sky-300">+350m (35 pts)</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-emerald-950/70 border border-emerald-400/35">
+              <span class="font-bold text-emerald-300">🪼 Rare (Uncommon)</span>
+              <span class="font-mono-tech text-emerald-300">+600m (60 pts)</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-amber-950/70 border border-amber-400/40">
+              <span class="font-bold text-amber-300">🦑 Deep Cut (Obscure)</span>
+              <span class="font-mono-tech text-amber-300">+850m (85 pts)</span>
+            </div>
+            <div class="flex items-center justify-between px-3 py-2 rounded-xl bg-fuchsia-950/75 border border-fuchsia-400/50">
+              <span class="font-bold text-fuchsia-300">👑 One in a Squillion</span>
+              <span class="font-mono-tech text-fuchsia-300">+1,000m (100 pts)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Most Depth Leaderboard Modal -->
+  <div id="leaderboard-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+    <div class="ocean-card-bright rounded-3xl max-w-xl w-full p-5 sm:p-7 pop-in max-h-[90vh] flex flex-col">
+      <div class="flex items-center justify-between gap-3 mb-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-2xl bg-amber-400/20 border border-amber-300/40 flex items-center justify-center text-xl">
+            🏆
+          </div>
+          <div>
+            <h2 class="font-display font-extrabold text-xl sm:text-2xl text-white leading-tight">Most depth</h2>
+            <p class="text-[11px] font-mono-tech text-cyan-300/80 uppercase tracking-wider">Highest Depth Reached by In-Game Username</p>
+          </div>
+        </div>
+        <button id="btn-close-leaderboard" type="button" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center transition cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Scrollable Leaderboard Rows -->
+      <div id="modal-leaderboard-list" class="flex-1 overflow-y-auto space-y-2 pr-1 min-h-[260px]">
+        <!-- Populated dynamically -->
+      </div>
+
+      <div class="mt-4 pt-3 border-t border-white/10 flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono-tech text-sky-300/75">
+        <span>MAX DEPTH: 8,000m (8 ROUNDS)</span>
+        <span>NEXT CHALLENGE IN <span id="lb-countdown-timer" class="text-amber-300 font-bold">00:00:00</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App Shell -->
+  <div class="relative z-10 min-h-screen flex flex-col justify-between max-w-5xl mx-auto px-3 sm:px-6 py-4 sm:py-6">
+    <!-- Top Header Bar -->
+    <header class="flex flex-wrap items-center justify-between gap-2.5 ocean-card rounded-2xl px-3.5 sm:px-5 py-2.5 sm:py-3">
+      <button id="btn-logo-home" type="button" class="flex items-center gap-2.5 text-left group cursor-pointer">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-cyan-400 to-indigo-500 flex items-center justify-center shadow-lg group-hover:scale-105 transition">
+          <span class="text-lg">🦑</span>
+        </div>
+        <div>
+          <div class="font-display font-extrabold text-sm sm:text-lg tracking-tight text-white leading-tight">
+            EGvillian_yt's <span class="text-cyan-300">daily challenge</span>
+          </div>
+          <div class="text-[10px] sm:text-[11px] font-mono-tech text-sky-300/80 uppercase tracking-wider flex items-center gap-2">
+            <span>8-Round Rare-Answer Game</span>
+            <span class="hidden md:inline text-cyan-400/50">•</span>
+            <span class="hidden md:inline text-amber-300">Next Challenge: <span id="header-countdown-timer">00:00:00</span></span>
+          </div>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <!-- Username badge button -->
+        <button id="btn-open-username" type="button" class="px-2.5 sm:px-3 py-2 rounded-xl bg-cyan-950/75 hover:bg-cyan-900/80 border border-cyan-400/30 text-cyan-200 text-xs font-mono-tech font-bold flex items-center gap-1.5 transition cursor-pointer" title="Change In-Game Username">
+          <span>🤿</span>
+          <span id="header-username-text" class="max-w-[95px] sm:max-w-[135px] truncate">Set Name</span>
+        </button>
+
+        <!-- Most depth Leaderboard button -->
+        <button id="btn-nav-leaderboard" type="button" class="px-2.5 sm:px-3 py-2 rounded-xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-300/35 text-amber-200 text-xs font-bold flex items-center gap-1.5 transition cursor-pointer">
+          <span>🏆</span>
+          <span>Most depth</span>
+        </button>
+
+        <!-- How to play button -->
+        <button id="btn-open-help" type="button" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 border border-white/15 text-sky-100 font-bold text-sm flex items-center justify-center transition cursor-pointer" title="How to Play">
+          ?
+        </button>
+
+        <!-- Audio mute toggle -->
+        <button id="btn-toggle-sound" type="button" class="w-9 h-9 rounded-xl bg-white/5 hover:bg-white/15 border border-white/15 text-sky-100 text-sm flex items-center justify-center transition cursor-pointer" title="Toggle Sound Effects">
+          🔊
+        </button>
+      </div>
+    </header>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 1: LANDING / START SCREEN                                    -->
+    <!-- =================================================================== -->
+    <main id="screen-start" class="my-auto py-5 sm:py-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <!-- Left Column: Hero & Daily Challenge Launch Card -->
+        <div class="lg:col-span-7 flex flex-col items-center text-center">
+          <!-- Live Next Challenge Countdown Pill -->
+          <div class="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-slate-950/80 border border-cyan-400/35 text-xs font-mono-tech text-cyan-200 mb-4 shadow-lg">
+            <span class="w-2 h-2 rounded-full bg-cyan-400 animate-ping"></span>
+            <span id="start-cycle-label">CYCLE DAY 1/7 · 8 ROUNDS</span>
+            <span class="text-sky-400/50">|</span>
+            <span class="text-amber-300 font-bold">NEXT CHALLENGE IN <span id="start-countdown-timer">00:00:00</span></span>
+          </div>
+
+          <!-- Glowing SVG Bioluminescent Squid Mascot -->
+          <div class="my-1 relative flex items-center justify-center">
+            <div class="absolute w-32 h-32 rounded-full bg-cyan-400/20 blur-2xl"></div>
+            <svg id="hero-squid-svg" class="w-24 h-24 sm:w-28 sm:h-28 squid-idle relative z-10" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Bioluminescent Squid Diver">
+              <defs>
+                <linearGradient id="squidMantle" x1="35" y1="12" x2="105" y2="95" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#38bdf8" />
+                  <stop offset="55%" stop-color="#818cf8" />
+                  <stop offset="100%" stop-color="#e879f9" />
+                </linearGradient>
+                <linearGradient id="squidFin" x1="20" y1="20" x2="120" y2="55" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.85" />
+                  <stop offset="100%" stop-color="#c084fc" stop-opacity="0.85" />
+                </linearGradient>
+              </defs>
+              <!-- Side fins -->
+              <path d="M70 14 C44 20, 26 38, 32 52 C42 54, 54 46, 70 42 C86 46, 98 54, 108 52 C114 38, 96 20, 70 14 Z" fill="url(#squidFin)" />
+              <!-- Mantle body -->
+              <path d="M70 10 C49 10, 42 42, 45 78 C46 86, 54 90, 70 90 C86 90, 94 86, 95 78 C98 42, 91 10, 70 10 Z" fill="url(#squidMantle)" stroke="#bae6fd" stroke-width="2" />
+              <!-- Bioluminescent spots -->
+              <circle cx="70" cy="32" r="3.5" fill="#fef08a" opacity="0.9" />
+              <circle cx="59" cy="48" r="2.5" fill="#a5f3fc" opacity="0.85" />
+              <circle cx="81" cy="48" r="2.5" fill="#a5f3fc" opacity="0.85" />
+              <!-- Cute glowing diver eyes -->
+              <circle cx="58" cy="72" r="7.5" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.8" />
+              <circle cx="82" cy="72" r="7.5" fill="#0f172a" stroke="#7dd3fc" stroke-width="1.8" />
+              <circle cx="56" cy="70" r="2.6" fill="#ffffff" />
+              <circle cx="80" cy="70" r="2.6" fill="#ffffff" />
+              <!-- Animated tentacles -->
+              <g class="tentacles-wave" stroke="#38bdf8" stroke-width="4.2" stroke-linecap="round">
+                <path d="M52 88 C45 104, 38 114, 43 126" />
+                <path d="M61 90 C58 107, 54 118, 59 130" stroke="#a855f7" />
+                <path d="M70 90 C70 108, 70 120, 70 132" stroke="#22d3ee" />
+                <path d="M79 90 C82 107, 86 118, 81 130" stroke="#a855f7" />
+                <path d="M88 88 C95 104, 102 114, 97 126" />
+              </g>
+            </svg>
+          </div>
+
+          <h1 class="font-display font-extrabold text-3xl sm:text-5xl tracking-tight text-white drop-shadow-md">
+            EGvillian_yt's <span class="text-transparent bg-clip-text bg-gradient-to-r from-cyan-300 via-sky-200 to-fuchsia-300">daily challenge</span>
+          </h1>
+          <p class="mt-2 max-w-xl text-sm sm:text-base text-sky-100/85 leading-relaxed">
+            Dive up to <strong class="text-cyan-300">8,000 meters</strong> across <strong class="text-white">8 daily rounds</strong>. Avoid obvious answers—the rarer your valid answer, the deeper your squid plunges!
+          </p>
+
+          <!-- Active Diver Status & Daily Lock Card -->
+          <div class="mt-5 w-full ocean-card rounded-3xl p-4 sm:p-5 text-left space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 pb-3 border-b border-white/10">
+              <div>
+                <div class="text-[11px] font-mono-tech uppercase tracking-wider text-sky-300/75">In-Game Username</div>
+                <div class="font-display font-extrabold text-lg text-white flex items-center gap-2">
+                  <span id="start-username-display">Diver</span>
+                  <button id="btn-edit-username-inline" type="button" class="text-xs font-mono-tech px-2.5 py-0.5 rounded-lg bg-white/10 hover:bg-white/20 text-cyan-300 transition cursor-pointer">
+                    Edit
+                  </button>
+                </div>
+              </div>
+              <div class="text-right">
+                <div class="text-[11px] font-mono-tech uppercase tracking-wider text-amber-300/80">Your Most Depth</div>
+                <div class="font-mono-tech font-extrabold text-lg text-amber-300"><span id="start-personal-best">0</span>m</div>
+              </div>
+            </div>
+
+            <!-- Primary Daily Challenge Action -->
+            <div id="daily-action-box">
+              <button id="btn-start-daily" type="button" class="w-full py-4 px-5 rounded-2xl bg-gradient-to-r from-cyan-400 via-sky-400 to-indigo-400 hover:from-cyan-300 hover:to-indigo-300 text-slate-950 font-display font-extrabold text-base sm:text-lg tracking-wide shadow-[0_10px_30px_rgba(56,189,248,0.35)] transition transform hover:-translate-y-0.5 cursor-pointer flex flex-col items-center justify-center">
+                <span>🌊 PLAY EGVILLIAN_YT'S DAILY CHALLENGE</span>
+                <span class="text-[11px] font-mono-tech font-bold opacity-80 mt-0.5">8 ROUNDS · STRICTLY 1 TRY PER DAY</span>
+              </button>
+            </div>
+
+            <!-- Locked Daily Status Box (Shown after 1 daily attempt is used) -->
+            <div id="daily-locked-box" class="hidden p-4 rounded-2xl bg-slate-950/80 border border-amber-400/40 text-center space-y-2">
+              <div class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 font-mono-tech text-xs font-bold">
+                <span>🔒 1/1 DAILY TRY COMPLETED TODAY</span>
+              </div>
+              <div class="text-sm text-sky-100">
+                Today's Official Depth: <strong id="locked-today-depth" class="font-mono-tech text-cyan-300 text-base">0m</strong> (<span id="locked-today-score" class="font-mono-tech">0</span> pts)
+              </div>
+              <div class="text-xs font-mono-tech text-sky-300/85">
+                Next challenge unlocks in <span id="locked-countdown-timer" class="text-amber-300 font-bold">00:00:00</span>
+              </div>
+              <div class="pt-1 flex flex-wrap items-center justify-center gap-2">
+                <button id="btn-view-today-result" type="button" class="px-3.5 py-2 rounded-xl bg-cyan-400/20 hover:bg-cyan-400/30 border border-cyan-300/40 text-cyan-200 text-xs font-bold transition cursor-pointer">
+                  📊 View Today's Scorecard
+                </button>
+              </div>
+            </div>
+
+            <!-- Secondary Practice Mode -->
+            <div class="pt-1">
+              <button id="btn-start-practice" type="button" class="w-full py-3 px-4 rounded-2xl bg-white/5 hover:bg-white/15 border border-white/15 text-sky-100 font-display font-bold text-xs sm:text-sm transition cursor-pointer">
+                🧭 Practice Dive (Random 8 Rounds · Does Not Affect Daily Lock)
+              </button>
+            </div>
+          </div>
+
+          <p class="mt-3 text-xs font-mono-tech text-sky-200/65">
+            New 8-round challenge every day · Questions repeat every 7 days.
+          </p>
+        </div>
+
+        <!-- Right Column: Prominent "Most depth" Leaderboard Card -->
+        <aside class="lg:col-span-5 ocean-card-bright rounded-3xl p-5 sm:p-6 flex flex-col">
+          <div class="flex items-center justify-between gap-2 pb-3.5 border-b border-white/10">
+            <div class="flex items-center gap-2.5">
+              <div class="w-10 h-10 rounded-2xl bg-amber-400/20 border border-amber-300/40 flex items-center justify-center text-xl">
+                🏆
+              </div>
+              <div>
+                <h2 class="font-display font-extrabold text-xl text-white leading-tight">Most depth</h2>
+                <p class="text-[11px] font-mono-tech text-cyan-300/80 uppercase tracking-wider">Highest Depth by Username</p>
+              </div>
+            </div>
+            <button id="btn-expand-leaderboard" type="button" class="px-2.5 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-mono-tech text-sky-200 transition cursor-pointer">
+              Full List
+            </button>
+          </div>
+
+          <!-- Inline Leaderboard Rows -->
+          <div id="inline-leaderboard-list" class="mt-3.5 space-y-2 max-h-[370px] overflow-y-auto pr-1">
+            <!-- Populated dynamically -->
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-white/10 flex items-center justify-between text-[11px] font-mono-tech text-sky-300/75">
+            <span>LIVE STANDINGS</span>
+            <span>MAX: 8,000m</span>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 2: ACTIVE 8-ROUND GAMEPLAY SCREEN                            -->
+    <!-- =================================================================== -->
+    <main id="screen-game" class="hidden my-auto py-4 sm:py-6 space-y-4">
+      <!-- Telemetry HUD Bar -->
+      <div class="ocean-card rounded-2xl p-3.5 sm:p-4 flex flex-wrap items-center justify-between gap-3">
+        <!-- Round & Mode Indicator -->
+        <div class="flex items-center gap-3">
+          <div class="px-3 py-1.5 rounded-xl bg-cyan-400/15 border border-cyan-300/35 font-mono-tech font-extrabold text-xs sm:text-sm text-cyan-300">
+            ROUND <span id="hud-round">1</span> / 8
+          </div>
+          <div>
+            <div id="hud-mode-label" class="text-[11px] font-mono-tech uppercase tracking-wider text-sky-300/80">
+              EGVILLIAN_YT'S DAILY CHALLENGE
+            </div>
+            <div id="hud-zone-label" class="font-display font-bold text-sm sm:text-base text-white">
+              ☀️ Sunlight Zone (0–200m)
+            </div>
+          </div>
+        </div>
+
+        <!-- Live Depth & Round Timer -->
+        <div class="flex items-center gap-3 sm:gap-5 ml-auto sm:ml-0">
+          <div class="text-right">
+            <div class="text-[10px] font-mono-tech uppercase tracking-wider text-sky-300/75">Current Depth</div>
+            <div class="font-mono-tech font-extrabold text-lg sm:text-2xl text-cyan-300 leading-none">
+              <span id="hud-depth">0</span>m
+            </div>
+          </div>
+
+          <div id="hud-timer-box" class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-slate-950/80 border-2 border-cyan-400/40 flex flex-col items-center justify-center">
+            <span id="hud-timer" class="font-mono-tech font-extrabold text-base sm:text-lg text-white leading-none">35</span>
+            <span class="text-[9px] font-mono-tech text-sky-300/70 uppercase">SEC</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bathymetric Progress Track & Animated Squid -->
+      <div class="ocean-card rounded-2xl px-4 py-3 flex items-center gap-4">
+        <div class="shrink-0">
+          <svg id="game-squid-svg" class="w-12 h-12 squid-idle" viewBox="0 0 140 140" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M70 14 C44 20, 26 38, 32 52 C42 54, 54 46, 70 42 C86 46, 98 54, 108 52 C114 38, 96 20, 70 14 Z" fill="#22d3ee" fill-opacity="0.85" />
+            <path d="M70 10 C49 10, 42 42, 45 78 C46 86, 54 90, 70 90 C86 90, 94 86, 95 78 C98 42, 91 10, 70 10 Z" fill="#38bdf8" stroke="#bae6fd" stroke-width="2" />
+            <circle cx="58" cy="72" r="7.5" fill="#0f172a" />
+            <circle cx="82" cy="72" r="7.5" fill="#0f172a" />
+            <circle cx="56" cy="70" r="2.6" fill="#ffffff" />
+            <circle cx="80" cy="70" r="2.6" fill="#ffffff" />
+            <g class="tentacles-wave" stroke="#38bdf8" stroke-width="4.5" stroke-linecap="round">
+              <path d="M52 88 C45 104, 38 114, 43 126" />
+              <path d="M70 90 C70 108, 70 120, 70 132" stroke="#e879f9" />
+              <path d="M88 88 C95 104, 102 114, 97 126" />
+            </g>
+          </svg>
+        </div>
+
+        <div class="flex-1 space-y-1.5">
+          <div class="flex justify-between text-[11px] font-mono-tech text-sky-200/80">
+            <span>0m SURFACE</span>
+            <span id="hud-points-label">0 / 800 PTS</span>
+            <span>8,000m HADAL TRENCH</span>
+          </div>
+          <div class="w-full h-3 rounded-full bg-slate-950/80 border border-white/10 overflow-hidden p-0.5">
+            <div id="depth-progress-bar" class="h-full rounded-full bg-gradient-to-r from-cyan-400 via-sky-400 to-fuchsia-400 transition-all duration-700" style="width: 2%;"></div>
+          </div>
+          <!-- 8 Round Step Pills -->
+          <div id="round-dots-row" class="grid grid-cols-8 gap-1.5 pt-1">
+            <!-- 8 round status indicators -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Question Card (Active Input State) -->
+      <section id="question-panel" class="ocean-card-bright rounded-3xl p-5 sm:p-8 pop-in">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+          <span id="question-category" class="px-3 py-1 rounded-full bg-sky-400/15 border border-sky-300/30 text-sky-200 font-mono-tech text-xs uppercase tracking-wider">
+            CATEGORY
+          </span>
+          <span class="text-xs font-mono-tech text-cyan-300/80">
+            Aim for a rare valid answer (+1,000m max)
+          </span>
+        </div>
+
+        <h2 id="question-text" class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-snug">
+          Loading prompt...
+        </h2>
+
+        <form id="answer-form" class="mt-6 space-y-3" autocomplete="off">
+          <div class="flex flex-col sm:flex-row gap-2.5">
+            <input
+              id="answer-input"
+              type="text"
+              autocomplete="off"
+              autocorrect="off"
+              autocapitalize="off"
+              spellcheck="false"
+              placeholder="Type your rarest valid answer..."
+              class="flex-1 px-4 py-4 rounded-2xl bg-slate-950/85 border-2 border-cyan-400/35 focus:border-cyan-300 focus:outline-none text-white font-display font-bold text-base sm:text-lg placeholder:text-sky-300/35 transition"
+            />
+            <button
+              id="btn-submit-answer"
+              type="submit"
+              class="px-7 py-4 rounded-2xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-display font-extrabold text-base tracking-wide shadow-lg transition cursor-pointer shrink-0"
+            >
+              DIVE ↓
+            </button>
+          </div>
+
+          <!-- Inline Spelling Suggestion / Validation Feedback -->
+          <div id="feedback-box" class="hidden rounded-2xl px-4 py-3 text-xs sm:text-sm font-semibold flex flex-wrap items-center justify-between gap-2">
+            <span id="feedback-message">Feedback message</span>
+            <button id="btn-accept-suggestion" type="button" class="hidden px-3 py-1.5 rounded-xl bg-cyan-400 text-slate-950 font-display font-extrabold text-xs hover:bg-cyan-300 transition cursor-pointer">
+              Use Suggestion
+            </button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Round Result Card (Shown after answering or timeout) -->
+      <section id="round-result-panel" class="hidden ocean-card-bright rounded-3xl p-5 sm:p-8 pop-in space-y-5">
+        <div class="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <div class="text-xs font-mono-tech uppercase tracking-wider text-sky-300/80">Your Submitted Answer</div>
+            <div id="result-user-answer" class="font-display font-extrabold text-2xl sm:text-3xl text-white mt-0.5">
+              Answer
+            </div>
+          </div>
+
+          <div class="text-left sm:text-right">
+            <span id="result-tier-badge" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider">
+              👑 ONE IN A SQUILLION
+            </span>
+            <div id="result-depth-gained" class="font-mono-tech font-extrabold text-xl sm:text-2xl text-cyan-300 mt-1">
+              +1,000m (+100 pts)
+            </div>
+          </div>
+        </div>
+
+        <!-- SPECIAL BRYREWOOD SMP SPOTLIGHT CARD (Triggered when answering "Bryrewood SMP" on a viral website question) -->
+        <div id="bryrewood-reward-card" class="hidden rounded-3xl bg-gradient-to-br from-emerald-950/95 via-teal-950/90 to-slate-950/95 border-2 border-emerald-400/75 p-5 sm:p-6 bryrewood-spotlight">
+          <div class="flex flex-col items-center text-center space-y-4">
+            <div class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-400/20 border border-emerald-300/45 text-emerald-300 font-mono-tech text-xs font-bold uppercase tracking-wider">
+              👑 ONE IN A SQUILLION · SECRET VIRAL WEBSITE DISCOVERY
+            </div>
+
+            <!-- Bryrewood SMP Logo Banner Picture (Matches uploaded Draft logo.png) -->
+            <div class="w-full max-w-xl rounded-2xl overflow-hidden border-2 border-emerald-400/60 shadow-2xl bg-sky-900">
+              <svg viewBox="0 0 960 440" class="w-full h-auto block" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bryrewood SMP Survival Multiplayer Logo">
+                <defs>
+                  <!-- Minecraft Sky Gradient -->
+                  <linearGradient id="mcSky" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#6fa8ff" />
+                    <stop offset="65%" stop-color="#9cc6ff" />
+                    <stop offset="100%" stop-color="#cde3ff" />
+                  </linearGradient>
+                  <!-- Mossy Stone & Grass Blocky Letter Fill -->
+                  <linearGradient id="mossyBlock" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#c4c3b6" />
+                    <stop offset="48%" stop-color="#b4b997" />
+                    <stop offset="76%" stop-color="#879e54" />
+                    <stop offset="100%" stop-color="#6b853c" />
+                  </linearGradient>
+                  <linearGradient id="bannerWood" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#a89e82" />
+                    <stop offset="100%" stop-color="#7c7358" />
+                  </linearGradient>
+                </defs>
+
+                <!-- Sky Background -->
+                <rect width="960" height="440" fill="url(#mcSky)" />
+
+                <!-- Blocky Clouds -->
+                <g fill="#ffffff" opacity="0.72">
+                  <rect x="60" y="36" width="140" height="24" />
+                  <rect x="95" y="24" width="80" height="14" />
+                  <rect x="430" y="22" width="160" height="22" />
+                  <rect x="740" y="45" width="150" height="24" />
+                  <rect x="770" y="33" width="85" height="14" />
+                </g>
+
+                <!-- Distant Voxel Trees & Hills -->
+                <g>
+                  <!-- Left Oak Tree -->
+                  <rect x="235" y="165" width="24" height="90" fill="#5c4028" />
+                  <rect x="190" y="95" width="115" height="75" fill="#467a2a" />
+                  <rect x="205" y="75" width="85" height="25" fill="#589336" />
+                  <!-- Right Oak Tree -->
+                  <rect x="678" y="135" width="30" height="125" fill="#5c4028" />
+                  <rect x="620" y="55" width="145" height="88" fill="#3f7024" />
+                  <rect x="642" y="32" width="100" height="28" fill="#538b32" />
+                </g>
+
+                <!-- Rolling Voxel Grass & Dirt Terrain -->
+                <g>
+                  <!-- Dirt Layer -->
+                  <polygon points="0,255 360,245 640,260 960,235 960,440 0,440" fill="#5e432c" />
+                  <polygon points="0,285 450,275 960,310 960,440 0,440" fill="#4a3320" />
+                  <!-- Grass Top Layer -->
+                  <polygon points="0,235 370,225 650,245 960,215 960,245 650,275 370,255 0,265" fill="#5b9636" />
+                  <polygon points="0,265 440,255 710,335 420,440 0,440" fill="#4e852c" />
+                  <!-- Voxel River Stream on Right -->
+                  <polygon points="690,265 960,295 960,375 760,330" fill="#3b7be3" />
+                  <polygon points="730,275 960,305 960,340 770,305" fill="#639cff" />
+                </g>
+
+                <!-- 3D Extruded Shadow Behind "BRYREWOOD SMP" -->
+                <text x="480" y="256" text-anchor="middle" font-family="Space Grotesk, Impact, sans-serif" font-weight="900" font-size="94" letter-spacing="3" fill="#2d3818" stroke="#11160a" stroke-width="14" stroke-linejoin="round">
+                  BRYREWOOD SMP
+                </text>
+                <!-- Main Mossy Blocky "BRYREWOOD SMP" Title -->
+                <text x="480" y="244" text-anchor="middle" font-family="Space Grotesk, Impact, sans-serif" font-weight="900" font-size="94" letter-spacing="3" fill="url(#mossyBlock)" stroke="#11160a" stroke-width="10" stroke-linejoin="round" paint-order="stroke">
+                  BRYREWOOD SMP
+                </text>
+
+                <!-- Decorative Stone Cracks Overlay -->
+                <g stroke="#4b533b" stroke-width="2.5" fill="none" opacity="0.7">
+                  <polyline points="115,185 122,198 114,210" />
+                  <polyline points="265,190 258,205 268,216" />
+                  <polyline points="445,186 452,202 444,215" />
+                  <polyline points="620,188 612,202 622,214" />
+                  <polyline points="815,186 823,200 814,214" />
+                </g>
+
+                <!-- Sub-Banner Plaque: "SURVIVAL MULTIPLAYER" -->
+                <rect x="305" y="266" width="350" height="44" rx="4" fill="url(#bannerWood)" stroke="#18181b" stroke-width="5" />
+                <rect x="311" y="272" width="338" height="32" rx="2" fill="none" stroke="#d6ceb4" stroke-width="1.5" opacity="0.55" />
+                <text x="480" y="295" text-anchor="middle" font-family="JetBrains Mono, monospace" font-weight="800" font-size="22" letter-spacing="2.5" fill="#fefce8" stroke="#1c1917" stroke-width="4" paint-order="stroke">
+                  SURVIVAL MULTIPLAYER
+                </text>
+              </svg>
+            </div>
+
+            <div class="space-y-2">
+              <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white">
+                check this website out
+              </h3>
+              <p class="text-xs sm:text-sm text-emerald-100/90">
+                You discovered the ultimate viral website answer: <strong class="text-emerald-300">Bryrewood SMP</strong>!
+              </p>
+              <div class="pt-1">
+                <a
+                  href="https://rb.gy/81g56c"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-6 py-3 rounded-2xl bg-gradient-to-r from-emerald-400 to-teal-300 hover:from-emerald-300 hover:to-teal-200 text-slate-950 font-display font-extrabold text-sm sm:text-base shadow-xl transition transform hover:-translate-y-0.5"
+                >
+                  <span>🌐 check this website out — https://rb.gy/81g56c</span>
+                  <span>↗</span>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Rarity Tier Examples for the Prompt -->
+        <div class="rounded-2xl bg-slate-950/65 border border-white/10 p-4 space-y-2.5">
+          <div class="text-xs font-mono-tech uppercase tracking-wider text-cyan-300/85">
+            Sample Answers Across Depth Tiers
+          </div>
+          <div id="result-examples-grid" class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-xs">
+            <!-- Populated dynamically -->
+          </div>
+        </div>
+
+        <button id="btn-next-round" type="button" class="w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-display font-extrabold text-base tracking-wide shadow-lg transition cursor-pointer">
+          NEXT ROUND →
+        </button>
+      </section>
+    </main>
+
+    <!-- =================================================================== -->
+    <!-- SCREEN 3: FINAL END-OF-DIVE SCORECARD & SUMMARY                     -->
+    <!-- =================================================================== -->
+    <main id="screen-end" class="hidden my-auto py-4 sm:py-6 space-y-5">
+      <div class="ocean-card-bright rounded-3xl p-6 sm:p-8 text-center pop-in">
+        <div id="end-mode-badge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-400/15 border border-cyan-300/35 text-cyan-200 font-mono-tech text-xs uppercase tracking-wider mb-3">
+          EGVILLIAN_YT'S DAILY CHALLENGE · COMPLETE
+        </div>
+
+        <h2 id="end-rank-title" class="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight">
+          Abyssal Explorer
+        </h2>
+        <p class="mt-1.5 text-sm text-sky-200/85">
+          Diver <strong id="end-username-label" class="text-cyan-300">Diver</strong> plunged through 8 rounds of rare trivia!
+        </p>
+
+        <!-- Final Telemetry Cards -->
+        <div class="mt-6 grid grid-cols-2 sm:grid-cols-3 gap-3 max-w-2xl mx-auto">
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-cyan-400/30">
+            <div class="text-[11px] font-mono-tech uppercase tracking-wider text-sky-300/75">Total Depth</div>
+            <div class="font-mono-tech font-extrabold text-2xl sm:text-3xl text-cyan-300 mt-1">
+              <span id="end-total-depth">0</span>m
+            </div>
+          </div>
+          <div class="p-4 rounded-2xl bg-slate-950/75 border border-indigo-400/30">
+            <div class="text-[11px] font-mono-tech uppercase tracking-wider text-sky-300/75">Total Score</div>
+            <div class="font-mono-tech font-extrabold text-2xl sm:text-3xl text-white mt-1">
+              <span id="end-total-score">0</span> <span class="text-sm text-sky-300/70">/ 800</span>
+            </div>
+          </div>
+          <div class="col-span-2 sm:col-span-1 p-4 rounded-2xl bg-slate-950/75 border border-amber-400/30">
+            <div class="text-[11px] font-mono-tech uppercase tracking-wider text-amber-300/80">Next Challenge In</div>
+            <div id="end-countdown-timer" class="font-mono-tech font-extrabold text-xl sm:text-2xl text-amber-300 mt-1">
+              00:00:00
+            </div>
+          </div>
+        </div>
+
+        <!-- Emoji Dive Grid -->
+        <div class="mt-5 inline-block px-5 py-3 rounded-2xl bg-slate-950/80 border border-white/10">
+          <div class="text-[10px] font-mono-tech uppercase tracking-widest text-sky-300/70 mb-1">8-Round Depth Strip</div>
+          <div id="end-emoji-strip" class="text-xl sm:text-2xl tracking-widest">
+            🦠🐟🪼🦑👑🦠🐟🪼
+          </div>
+        </div>
+
+        <!-- End Screen Action Buttons -->
+        <div class="mt-6 flex flex-wrap items-center justify-center gap-3">
+          <button id="btn-share-scorecard" type="button" class="px-6 py-3.5 rounded-2xl bg-gradient-to-r from-cyan-400 to-sky-400 hover:from-cyan-300 hover:to-sky-300 text-slate-950 font-display font-extrabold text-sm sm:text-base shadow-lg transition cursor-pointer">
+            📋 Share Dive Scorecard
+          </button>
+          <button id="btn-end-leaderboard" type="button" class="px-6 py-3.5 rounded-2xl bg-amber-400/20 hover:bg-amber-400/30 border border-amber-300/40 text-amber-200 font-display font-extrabold text-sm sm:text-base transition cursor-pointer">
+            🏆 Most depth Leaderboard
+          </button>
+          <button id="btn-end-home" type="button" class="px-5 py-3.5 rounded-2xl bg-white/10 hover:bg-white/20 border border-white/15 text-white font-display font-bold text-sm sm:text-base transition cursor-pointer">
+            ← Return to Surface
+          </button>
+        </div>
+      </div>
+
+      <!-- Detailed 8-Round Recap List -->
+      <div class="ocean-card rounded-3xl p-5 sm:p-6">
+        <h3 class="font-display font-extrabold text-lg text-white mb-3">8-Round Dive Log</h3>
+        <div id="end-recap-list" class="space-y-2.5">
+          <!-- Populated dynamically -->
+        </div>
+      </div>
+    </main>
+
+    <!-- Bottom Footer -->
+    <footer class="mt-6 text-center text-[11px] font-mono-tech text-sky-200/60">
+      EGvillian_yt's daily challenge · 8 Rounds Daily · 7-Day Question Rotation Cycle
+    </footer>
+  </div>
+
+  <!-- Firebase + Complete Game Engine Module -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+    import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+    import { getFirestore, doc, getDoc, setDoc, collection, onSnapshot } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+    // =========================================================================
+    // 1. INAPPROPRIATE WORD / PROFANITY FILTER FOR IN-GAME USERNAMES
+    // =========================================================================
+    const RESTRICTED_WORDS = [
+      "fuck", "shit", "bitch", "asshole", "bastard", "dick", "cock", "pussy",
+      "cunt", "whore", "slut", "fag", "faggot", "nigger", "nigga", "retard",
+      "rape", "rapist", "nazi", "hitler", "porn", "hentai", "sex", "penis",
+      "vagina", "boob", "tits", "cum", "jizz", "dildo", "jerkoff", "wank",
+      "kys", "killurself", "killyourself", "suicide", "terrorist", "isis",
+      "pedo", "pedophile", "molest", "incest", "chink", "spic", "kike", "wetback",
+      "motherfucker", "bullshit", "cocksucker", "twat", "prick", "wanker", "bollocks",
+      "jackass", "dumbass", "dipshit", "shithead", "dickhead", "asswipe", "scumbag",
+      "nazi", "kkk", "pornhub", "onlyfans", "nsfw", "bdsm", "fetish", "erotic"
+    ];
+
+    function normalizeLeetspeak(str) {
+      return str
+        .toLowerCase()
+        .replace(/[@4]/g, "a")
+        .replace(/[3]/g, "e")
+        .replace(/[1!|]/g, "i")
+        .replace(/[0]/g, "o")
+        .replace(/[$5]/g, "s")
+        .replace(/[7+]/g, "t")
+        .replace(/[^a-z0-9]/g, "");
+    }
+
+    function validateUsername(rawName) {
+      const trimmed = (rawName || "").trim();
+      if (trimmed.length < 3 || trimmed.length > 18) {
+        return { valid: false, reason: "Username must be between 3 and 18 characters." };
+      }
+      if (!/^[a-zA-Z0-9_]+$/.test(trimmed)) {
+        return { valid: false, reason: "Only letters, numbers, and underscores (_) are allowed." };
+      }
+      const lower = trimmed.toLowerCase();
+      const leetNormalized = normalizeLeetspeak(trimmed);
+
+      // Restrict owner callsign EGvillian_yt (case-insensitive & stripped/leet variants)
+      if (
+        lower === "egvillian_yt" ||
+        lower.replace(/_/g, "") === "egvillianyt" ||
+        leetNormalized === "egvillianyt"
+      ) {
+        return {
+          valid: false,
+          reason: "Owner restricted this username because no one should use the website owner's name."
+        };
+      }
+
+      // Disallow generic placeholder/guest names on the leaderboard
+      if (
+        lower === "anonymous" ||
+        lower === "guest" ||
+        lower === "diver" ||
+        lower === "setname" ||
+        lower === "unregistereddiver"
+      ) {
+        return {
+          valid: false,
+          reason: "Please choose a unique personal username."
+        };
+      }
+
+      for (const badWord of RESTRICTED_WORDS) {
+        if (lower.includes(badWord) || leetNormalized.includes(badWord)) {
+          return {
+            valid: false,
+            reason: "Inappropriate words are not allowed in usernames. Please pick a clean callsign."
+          };
+        }
+      }
+      return { valid: true, clean: trimmed };
+    }
+
+    function isLeaderboardEligibleUsername(name) {
+      if (typeof name !== "string") return false;
+      const check = validateUsername(name);
+      return check.valid;
+    }
+
+    // =========================================================================
+    // 2. 56-QUESTION BANK ORGANIZED INTO A DETERMINISTIC 7-DAY CYCLE (8 PER DAY)
+    // =========================================================================
+    // Every day of the 7-day cycle has 8 distinct questions, repeating every 7 days.
+    // Questions containing "what is a viral website" award "One in a Squillion"
+    // (+1,000m) for "Bryrewood SMP" and display the custom logo + website link.
+    const QUESTION_BANK_56 = [
+      // ===================== DAY 0 (8 ROUNDS) =====================
+      {
+        category: "Internet & Gaming",
+        question: "What is a viral website?",
+        viralWebsitePrompt: true,
+        tiers: {
+          plankton: ["YouTube", "Google", "TikTok", "Instagram", "Facebook", "Twitter", "X", "Reddit", "Wikipedia", "Amazon"],
+          schooler: ["Discord", "Twitch", "Netflix", "Spotify", "Roblox", "Pinterest", "LinkedIn", "Snapchat"],
+          rare: ["Newgrounds", "Coolmath Games", "Neopets", "Club Penguin", "Archive.org", "Wayback Machine", "Sporcle"],
+          deepcut: ["StumbleUpon", "Homestar Runner", "YTMND", "GeoCities", "Kongregate", "Miniclip", "Addicting Games"],
+          squillion: ["Bryrewood SMP"]
+        },
+        aliases: {
+          "bryrewood": "Bryrewood SMP",
+          "bryrewoodsmp": "Bryrewood SMP",
+          "briarwood smp": "Bryrewood SMP",
+          "briarwood": "Bryrewood SMP"
+        }
+      },
+      {
+        category: "Geography",
+        question: "Name a country with a coastline on the Baltic Sea",
+        tiers: {
+          plankton: ["Sweden", "Germany", "Poland", "Russia", "Finland"],
+          schooler: ["Denmark"],
+          rare: ["Lithuania"],
+          deepcut: ["Latvia"],
+          squillion: ["Estonia"]
+        }
+      },
+      {
+        category: "Astronomy",
+        question: "Name a moon in our Solar System",
+        tiers: {
+          plankton: ["Moon", "Europa", "Titan"],
+          schooler: ["Io", "Ganymede", "Callisto", "Phobos", "Deimos"],
+          rare: ["Enceladus", "Triton", "Charon", "Mimas"],
+          deepcut: ["Iapetus", "Rhea", "Dione", "Tethys", "Oberon", "Titania", "Miranda"],
+          squillion: ["Hyperion", "Amalthea", "Proteus", "Nereid", "Phoebe", "Umbriel", "Ariel", "Nix", "Hydra", "Pan"]
+        }
+      },
+      {
+        category: "Science",
+        question: "Name a noble gas on the Periodic Table",
+        tiers: {
+          plankton: ["Helium", "Neon"],
+          schooler: ["Argon"],
+          rare: ["Krypton"],
+          deepcut: ["Xenon", "Radon"],
+          squillion: ["Oganesson"]
+        }
+      },
+      {
+        category: "Culinary",
+        question: "Name a traditional Italian pasta shape",
+        tiers: {
+          plankton: ["Spaghetti", "Penne", "Macaroni", "Fettuccine", "Lasagna", "Ravioli"],
+          schooler: ["Linguine", "Rigatoni", "Fusilli", "Farfalle", "Tortellini", "Gnocchi", "Orzo"],
+          rare: ["Tagliatelle", "Pappardelle", "Bucatini", "Orecchiette", "Ziti", "Cavatappi", "Angel Hair", "Capellini"],
+          deepcut: ["Conchiglie", "Gemelli", "Manicotti", "Cannelloni", "Ditalini", "Paccheri", "Radiatori"],
+          squillion: ["Strozzapreti", "Trofie", "Mafaldine", "Bigoli", "Pici", "Casoncelli", "Malloreddus", "Fregola", "Busiate"]
+        }
+      },
+      {
+        category: "Music",
+        question: "Name a woodwind musical instrument",
+        tiers: {
+          plankton: ["Flute", "Clarinet", "Saxophone"],
+          schooler: ["Oboe", "Bassoon", "Piccolo", "Recorder"],
+          rare: ["English Horn", "Bagpipes", "Harmonica", "Pan Flute"],
+          deepcut: ["Bass Clarinet", "Contrabassoon", "Ocarina", "Tin Whistle", "Fife"],
+          squillion: ["Shawm", "Duduk", "Shakuhachi", "Crumhorn", "Heckelfone", "Sarrusophone", "Chalumeau"]
+        }
+      },
+      {
+        category: "Animals",
+        question: "Name a flightless bird species",
+        tiers: {
+          plankton: ["Penguin", "Ostrich", "Emu"],
+          schooler: ["Kiwi", "Flamingo"],
+          rare: ["Cassowary", "Rhea", "Dodo"],
+          deepcut: ["Kakapo", "Takahe", "Weka", "Flightless Cormorant"],
+          squillion: ["Moa", "Elephant Bird", "Great Auk", "Inaccessible Island Rail", "Steamer Duck", "Kagu"]
+        }
+      },
+      {
+        category: "Technology",
+        question: "Name a computer programming language",
+        tiers: {
+          plankton: ["Python", "JavaScript", "Java", "C", "C++", "C#", "HTML", "CSS", "SQL"],
+          schooler: ["TypeScript", "Ruby", "PHP", "Swift", "Go", "Rust", "Kotlin", "R"],
+          rare: ["Perl", "Scala", "Haskell", "Lua", "Dart", "MATLAB", "Assembly", "Objective-C"],
+          deepcut: ["Elixir", "Clojure", "Erlang", "Fortran", "COBOL", "Pascal", "Julia", "Solidity", "Zig"],
+          squillion: ["Ada", "Lisp", "Prolog", "Smalltalk", "APL", "Forth", "Nim", "Crystal", "OCaml", "F#", "Brainfuck"]
+        }
+      },
+
+      // ===================== DAY 1 (8 ROUNDS) =====================
+      {
+        category: "World Geography",
+        question: "Name a landlocked country in Europe",
+        tiers: {
+          plankton: ["Switzerland", "Austria"],
+          schooler: ["Hungary", "Czech Republic", "Czechia", "Slovakia", "Luxembourg"],
+          rare: ["Serbia", "Belarus", "Moldova", "North Macedonia", "Vatican City"],
+          deepcut: ["Andorra", "Liechtenstein", "San Marino", "Kosovo"],
+          squillion: ["Liechtenstein", "San Marino", "Andorra"]
+        }
+      },
+      {
+        category: "Literature",
+        question: "Name a play written by William Shakespeare",
+        tiers: {
+          plankton: ["Hamlet", "Macbeth", "Romeo and Juliet", "Othello", "King Lear"],
+          schooler: ["Julius Caesar", "A Midsummer Night's Dream", "The Tempest", "Twelfth Night", "Much Ado About Nothing"],
+          rare: ["The Merchant of Venice", "Richard III", "Henry V", "The Taming of the Shrew", "As You Like It", "Antony and Cleopatra"],
+          deepcut: ["Coriolanus", "The Winter's Tale", "Measure for Measure", "Cymbeline", "Titus Andronicus", "The Comedy of Errors"],
+          squillion: ["Timon of Athens", "Pericles", "Troilus and Cressida", "The Two Gentlemen of Verona", "All's Well That Ends Well", "King John"]
+        }
+      },
+      {
+        category: "Human Anatomy",
+        question: "Name a bone in the human body",
+        tiers: {
+          plankton: ["Skull", "Femur", "Rib", "Spine", "Pelvis", "Jaw"],
+          schooler: ["Tibia", "Fibula", "Humerus", "Radius", "Ulna", "Clavicle", "Patella", "Sternum", "Scapula"],
+          rare: ["Mandible", "Maxilla", "Cranium", "Coccyx", "Sacrum", "Metatarsal", "Metacarpal", "Phalanges"],
+          deepcut: ["Zygomatic", "Hyoid", "Calcaneus", "Talus", "Occipital", "Parietal", "Temporal", "Frontal"],
+          squillion: ["Stapes", "Incus", "Malleus", "Sphenoid", "Ethmoid", "Vomer", "Pisiform", "Triquetrum", "Hamate", "Cuboid"]
+        }
+      },
+      {
+        category: "Mythology",
+        question: "Name an Olympian or major deity from Greek Mythology",
+        tiers: {
+          plankton: ["Zeus", "Poseidon", "Hades", "Athena", "Apollo", "Ares", "Aphrodite", "Hera", "Hermes"],
+          schooler: ["Artemis", "Hephaestus", "Dionysus", "Demeter", "Hestia", "Persephone"],
+          rare: ["Prometheus", "Atlas", "Cronus", "Eros", "Nike", "Pan", "Helios", "Selene"],
+          deepcut: ["Hecate", "Nemesis", "Hypnos", "Thanatos", "Morpheus", "Iris", "Tyche", "Eris", "Nyx"],
+          squillion: ["Asclepius", "Hebe", "Eileithyia", "Boreas", "Zephyrus", "Notus", "Eurus", "Melinoe", "Zagreus", "Momus"]
+        }
+      },
+      {
+        category: "Cinema",
+        question: "Name an animated feature film by Studio Ghibli",
+        tiers: {
+          plankton: ["Spirited Away", "My Neighbor Totoro", "Princess Mononoke", "Howl's Moving Castle"],
+          schooler: ["Kiki's Delivery Service", "Ponyo", "Castle in the Sky", "The Boy and the Heron"],
+          rare: ["Nausicaa of the Valley of the Wind", "Grave of the Fireflies", "Porco Rosso", "The Wind Rises", "Arrietty"],
+          deepcut: ["Whisper of the Heart", "The Cat Returns", "From Up on Poppy Hill", "When Marnie Was There", "Pom Poko"],
+          squillion: ["The Tale of the Princess Kaguya", "Only Yesterday", "Ocean Waves", "My Neighbors the Yamadas", "Tales from Earthsea"]
+        }
+      },
+      {
+        category: "Economics",
+        question: "Name an official national currency in use today",
+        tiers: {
+          plankton: ["Dollar", "Euro", "Pound", "Yen", "Peso"],
+          schooler: ["Rupee", "Yuan", "Franc", "Won", "Ruble", "Krona", "Krone", "Real", "Dinar"],
+          rare: ["Baht", "Rand", "Lira", "Zloty", "Forint", "Shekel", "Ringgit", "Rupiah", "Riyal", "Dirham"],
+          deepcut: ["Quetzal", "Colon", "Cordoba", "Guarani", "Lev", "Leu", "Koruna", "Taka", "Dong", "Naira", "Cedi"],
+          squillion: ["Ngultrum", "Tugrik", "Kip", "Riel", "Kyat", "Som", "Tenge", "Manat", "Lari", "Dram", "Birr", "Kwacha", "Pula", "Vatu"]
+        }
+      },
+      {
+        category: "Board & Tabletop Games",
+        question: "Name a standard chess piece (or historic/fairy variant)",
+        tiers: {
+          plankton: ["Pawn", "Queen", "King"],
+          schooler: ["Knight", "Rook", "Bishop"],
+          rare: ["Castle", "Horse"],
+          deepcut: ["Alfil", "Ferz"],
+          squillion: ["Empress", "Princess", "Chancellor", "Archbishop", "Mann", "Nightrider", "Camel", "Zebra"]
+        }
+      },
+      {
+        category: "Earth Science",
+        question: "Name a gemstone or precious mineral",
+        tiers: {
+          plankton: ["Diamond", "Ruby", "Emerald", "Sapphire"],
+          schooler: ["Amethyst", "Pearl", "Opal", "Topaz", "Jade", "Turquoise", "Garnet"],
+          rare: ["Aquamarine", "Peridot", "Onyx", "Citrine", "Moonstone", "Lapis Lazuli", "Malachite", "Amber"],
+          deepcut: ["Tanzanite", "Alexandrite", "Tourmaline", "Spinel", "Zircon", "Morganite", "Kunzite", "Chrysoberyl"],
+          squillion: ["Painite", "Benitoite", "Taaffeite", "Jeremejevite", "Grandidierite", "Musgravite", "Poudretteite", "Bixbite"]
+        }
+      },
+
+      // ===================== DAY 2 (8 ROUNDS) =====================
+      {
+        category: "Internet & Gaming",
+        question: "What is a viral website?",
+        viralWebsitePrompt: true,
+        tiers: {
+          plankton: ["YouTube", "Google", "TikTok", "Instagram", "Facebook", "Twitter", "X", "Reddit", "Wikipedia", "Amazon"],
+          schooler: ["Discord", "Twitch", "Netflix", "Spotify", "Roblox", "Pinterest", "LinkedIn", "Snapchat"],
+          rare: ["Newgrounds", "Coolmath Games", "Neopets", "Club Penguin", "Archive.org", "Wayback Machine", "Sporcle"],
+          deepcut: ["StumbleUpon", "Homestar Runner", "YTMND", "GeoCities", "Kongregate", "Miniclip", "Addicting Games"],
+          squillion: ["Bryrewood SMP"]
+        },
+        aliases: {
+          "bryrewood": "Bryrewood SMP",
+          "bryrewoodsmp": "Bryrewood SMP",
+          "briarwood smp": "Bryrewood SMP",
+          "briarwood": "Bryrewood SMP"
+        }
+      },
+      {
+        category: "US Geography",
+        question: "Name a U.S. state that borders Canada",
+        tiers: {
+          plankton: ["New York", "Washington", "Michigan", "Alaska", "Maine"],
+          schooler: ["Minnesota", "Montana", "North Dakota", "Vermont", "New Hampshire"],
+          rare: ["Idaho", "Ohio", "Pennsylvania"],
+          deepcut: ["Ohio", "Pennsylvania"],
+          squillion: ["Pennsylvania", "Ohio"]
+        }
+      },
+      {
+        category: "Animals",
+        question: "Name a marsupial mammal",
+        tiers: {
+          plankton: ["Kangaroo", "Koala", "Opossum", "Possum"],
+          schooler: ["Wombat", "Tasmanian Devil", "Wallaby"],
+          rare: ["Sugar Glider", "Quokka", "Bandicoot"],
+          deepcut: ["Bilby", "Numbat", "Quoll", "Tree Kangaroo", "Pademelon"],
+          squillion: ["Thylacine", "Cuscus", "Dunnart", "Kowari", "Mulgara", "Bettong", "Potoroo", "Planigale"]
+        }
+      },
+      {
+        category: "Music",
+        question: "Name a percussion instrument",
+        tiers: {
+          plankton: ["Drums", "Drum", "Snare Drum", "Cymbal", "Tambourine", "Triangle"],
+          schooler: ["Xylophone", "Bongos", "Maracas", "Timpani", "Cowbell", "Bass Drum"],
+          rare: ["Marimba", "Vibraphone", "Conga", "Djembe", "Gong", "Castanets", "Glockenspiel"],
+          deepcut: ["Cajon", "Tabla", "Kalimba", "Steel Drum", "Handpan", "Chimes", "Tubular Bells", "Woodblock"],
+          squillion: ["Bodhran", "Agogo", "Cuica", "Cabasa", "Vibraslap", "Guiro", "Udu", "Taiko", "Mridangam", "Berimbau"]
+        }
+      },
+      {
+        category: "Chemistry",
+        question: "Name a chemical element whose symbol does NOT match its English name",
+        tiers: {
+          plankton: ["Gold", "Silver", "Iron", "Sodium", "Potassium", "Lead", "Mercury"],
+          schooler: ["Copper", "Tin", "Tungsten"],
+          rare: ["Antimony"],
+          deepcut: ["Antimony", "Tungsten"],
+          squillion: ["Antimony"]
+        },
+        aliases: {
+          "au": "Gold", "ag": "Silver", "fe": "Iron", "na": "Sodium", "k": "Potassium",
+          "pb": "Lead", "hg": "Mercury", "cu": "Copper", "sn": "Tin", "w": "Tungsten", "sb": "Antimony"
+        }
+      },
+      {
+        category: "Sports",
+        question: "Name a Summer Olympic sport",
+        tiers: {
+          plankton: ["Swimming", "Basketball", "Soccer", "Football", "Gymnastics", "Tennis", "Track and Field", "Athletics"],
+          schooler: ["Volleyball", "Boxing", "Cycling", "Archery", "Fencing", "Rowing", "Golf", "Badminton"],
+          rare: ["Table Tennis", "Judo", "Taekwondo", "Wrestling", "Weightlifting", "Diving", "Water Polo", "Triathlon"],
+          deepcut: ["Handball", "Field Hockey", "Equestrian", "Canoeing", "Sailing", "Shooting", "Skateboarding", "Surfing", "Sport Climbing"],
+          squillion: ["Modern Pentathlon", "Breakdancing", "Breaking", "Trampoline", "BMX", "Artistic Swimming", "Synchronized Swimming", "Rugby Sevens"]
+        }
+      },
+      {
+        category: "Food & Drink",
+        question: "Name a variety of cheese",
+        tiers: {
+          plankton: ["Cheddar", "Mozzarella", "Parmesan", "Swiss", "American", "Brie", "Gouda"],
+          schooler: ["Feta", "Provolone", "Blue Cheese", "Pepper Jack", "Ricotta", "Camembert", "Monterey Jack"],
+          rare: ["Gruyere", "Gorgonzola", "Manchego", "Havarti", "Colby", "Muenster", "Roquefort", "Mascarpone"],
+          deepcut: ["Halloumi", "Paneer", "Burrata", "Asiago", "Fontina", "Pecorino", "Emmental", "Stilton", "Edam"],
+          squillion: ["Comte", "Raclette", "Taleggio", "Limburger", "Jarlsberg", "Cotija", "Oaxaca", "Queso Fresco", "Wensleydale", "Caciocavallo"]
+        }
+      },
+      {
+        category: "World History",
+        question: "Name one of the Seven Wonders of the Ancient World",
+        tiers: {
+          plankton: ["Great Pyramid of Giza", "Pyramids of Giza", "Pyramid of Giza", "Pyramids"],
+          schooler: ["Hanging Gardens of Babylon", "Hanging Gardens", "Colossus of Rhodes"],
+          rare: ["Statue of Zeus at Olympia", "Statue of Zeus", "Lighthouse of Alexandria"],
+          deepcut: ["Temple of Artemis", "Temple of Artemis at Ephesus"],
+          squillion: ["Mausoleum at Halicarnassus", "Mausoleum of Maussollos"]
+        }
+      },
+
+      // ===================== DAY 3 (8 ROUNDS) =====================
+      {
+        category: "World Geography",
+        question: "Name a country in South America",
+        tiers: {
+          plankton: ["Brazil", "Argentina", "Colombia", "Peru", "Chile"],
+          schooler: ["Venezuela", "Ecuador", "Bolivia", "Uruguay", "Paraguay"],
+          rare: ["Guyana"],
+          deepcut: ["Suriname"],
+          squillion: ["Suriname", "Guyana"]
+        }
+      },
+      {
+        category: "Space & Astronomy",
+        question: "Name a constellation in the night sky",
+        tiers: {
+          plankton: ["Orion", "Ursa Major", "Big Dipper", "Leo", "Scorpius", "Scorpio", "Gemini", "Taurus"],
+          schooler: ["Ursa Minor", "Little Dipper", "Cassiopeia", "Andromeda", "Aries", "Virgo", "Libra", "Sagittarius", "Capricorn", "Aquarius", "Pisces", "Cancer"],
+          rare: ["Pegasus", "Cygnus", "Lyra", "Draco", "Perseus", "Hercules", "Centaurus", "Canis Major", "Phoenix"],
+          deepcut: ["Bootes", "Aquila", "Ophiuchus", "Auriga", "Carina", "Crux", "Southern Cross", "Hydra", "Corvus", "Cepheus"],
+          squillion: ["Monoceros", "Lynx", "Camelopardalis", "Lacerta", "Vulpecula", "Delphinus", "Equuleus", "Triangulum", "Fornax", "Sculptor", "Chamaeleon", "Tucana"]
+        }
+      },
+      {
+        category: "Animals",
+        question: "Name a recognized dog breed",
+        tiers: {
+          plankton: ["Golden Retriever", "Labrador Retriever", "Labrador", "German Shepherd", "Poodle", "Bulldog", "Beagle", "Chihuahua", "Pug", "Husky"],
+          schooler: ["Rottweiler", "Dachshund", "Boxer", "Corgi", "Doberman", "Dalmatian", "Shih Tzu", "Border Collie", "Great Dane", "Cocker Spaniel"],
+          rare: ["Bernese Mountain Dog", "Australian Shepherd", "Basset Hound", "Samoyed", "Akita", "Shiba Inu", "Greyhound", "Whippet", "Maltese", "Pomeranian"],
+          deepcut: ["Vizsla", "Weimaraner", "Rhodesian Ridgeback", "Basenji", "Borzoi", "Saluki", "Papillon", "Havanese", "Keeshond", "Chow Chow", "Shar Pei"],
+          squillion: ["Xoloitzcuintli", "Lagotto Romagnolo", "Azawakh", "Puli", "Komondor", "Schipperke", "Boerboel", "Leonberger", "Kuvasz", "Otterhound", "Bergamasco", "Lowchen"]
+        }
+      },
+      {
+        category: "Botany & Nature",
+        question: "Name a tree species",
+        tiers: {
+          plankton: ["Oak", "Pine", "Maple", "Birch", "Willow", "Palm", "Redwood", "Apple"],
+          schooler: ["Cedar", "Spruce", "Fir", "Elm", "Ash", "Cherry", "Magnolia", "Sequoia", "Eucalyptus"],
+          rare: ["Sycamore", "Poplar", "Cypress", "Hickory", "Walnut", "Chestnut", "Beech", "Alder", "Banyan", "Baobab"],
+          deepcut: ["Ginkgo", "Juniper", "Hemlock", "Dogwood", "Acacia", "Mahogany", "Teak", "Ebony", "Larch", "Yew"],
+          squillion: ["Tamarack", "Jacaranda", "Metasequoia", "Dawn Redwood", "Monkey Puzzle", "Bristlecone Pine", "Dragon Blood Tree", "Hornbeam", "Serviceberry"]
+        }
+      },
+      {
+        category: "Mathematics",
+        question: "Name a 2D geometric polygon",
+        tiers: {
+          plankton: ["Triangle", "Square", "Rectangle", "Pentagon", "Hexagon", "Octagon"],
+          schooler: ["Heptagon", "Nonagon", "Decagon", "Rhombus", "Trapezoid", "Parallelogram"],
+          rare: ["Dodecagon", "Hendecagon", "Undecagon", "Kite", "Quadrilateral"],
+          deepcut: ["Icosagon", "Pentadecagon", "Tetradecagon", "Tridecagon", "Hexadecagon"],
+          squillion: ["Chiliagon", "Myriagon", "Megagon", "Apeirogon", "Enneadecagon", "Octadecagon", "Heptadecagon"]
+        }
+      },
+      {
+        category: "World Capitals",
+        question: "Name the capital city of an African nation",
+        tiers: {
+          plankton: ["Cairo", "Nairobi", "Cape Town", "Pretoria", "Lagos"],
+          schooler: ["Accra", "Addis Ababa", "Algiers", "Rabat", "Tunis", "Dakar", "Kampala", "Kigali"],
+          rare: ["Lusaka", "Harare", "Kinshasa", "Luanda", "Maputo", "Windhoek", "Gaborone", "Abuja", "Khartoum"],
+          deepcut: ["Antananarivo", "Bamako", "Ouagadougou", "Niamey", "Conakry", "Freetown", "Monrovia", "Tripoli", "Mogadishu"],
+          squillion: ["Yamoussoukro", "Lilongwe", "Mbabane", "Maseru", "Gitega", "Bujumbura", "N'Djamena", "Bangui", "Libreville", "Malabo", "Asmara", "Dodoma", "Moroni", "Praia"]
+        }
+      },
+      {
+        category: "Colors & Art",
+        question: "Name a shade of blue",
+        tiers: {
+          plankton: ["Navy", "Sky Blue", "Baby Blue", "Royal Blue", "Light Blue", "Dark Blue", "Turquoise", "Teal", "Cyan"],
+          schooler: ["Cobalt", "Indigo", "Aqua", "Sapphire", "Midnight Blue", "Powder Blue", "Robin Egg Blue"],
+          rare: ["Cerulean", "Azure", "Ultramarine", "Periwinkle", "Prussian Blue", "Slate Blue", "Steel Blue", "Cornflower Blue"],
+          deepcut: ["Phthalo Blue", "Egyptian Blue", "Cadet Blue", "Capri", "Zaffre", "Maya Blue", "Delft Blue"],
+          squillion: ["YInMn Blue", "Woad", "Glaucous", "Bice", "Smalt", "Cendre", "Verditer"]
+        }
+      },
+      {
+        category: "Weather & Meteorology",
+        question: "Name a cloud type",
+        tiers: {
+          plankton: ["Cumulus", "Stratus", "Cirrus", "Cumulonimbus"],
+          schooler: ["Nimbus", "Nimbostratus", "Stratocumulus", "Cirrostratus", "Cirrocumulus"],
+          rare: ["Altostratus", "Altocumulus"],
+          deepcut: ["Lenticular", "Mammatus", "Contrail"],
+          squillion: ["Noctilucent", "Nacreous", "Pileus", "Kelvin-Helmholtz", "Pyrocumulus", "Asperitas", "Virga"]
+        }
+      },
+
+      // ===================== DAY 4 (8 ROUNDS) =====================
+      {
+        category: "Internet & Gaming",
+        question: "What is a viral website?",
+        viralWebsitePrompt: true,
+        tiers: {
+          plankton: ["YouTube", "Google", "TikTok", "Instagram", "Facebook", "Twitter", "X", "Reddit", "Wikipedia", "Amazon"],
+          schooler: ["Discord", "Twitch", "Netflix", "Spotify", "Roblox", "Pinterest", "LinkedIn", "Snapchat"],
+          rare: ["Newgrounds", "Coolmath Games", "Neopets", "Club Penguin", "Archive.org", "Wayback Machine", "Sporcle"],
+          deepcut: ["StumbleUpon", "Homestar Runner", "YTMND", "GeoCities", "Kongregate", "Miniclip", "Addicting Games"],
+          squillion: ["Bryrewood SMP"]
+        },
+        aliases: {
+          "bryrewood": "Bryrewood SMP",
+          "bryrewoodsmp": "Bryrewood SMP",
+          "briarwood smp": "Bryrewood SMP",
+          "briarwood": "Bryrewood SMP"
+        }
+      },
+      {
+        category: "Marine Biology",
+        question: "Name a species of shark",
+        tiers: {
+          plankton: ["Great White Shark", "Great White", "Hammerhead", "Hammerhead Shark", "Tiger Shark", "Bull Shark", "Whale Shark"],
+          schooler: ["Mako Shark", "Mako", "Nurse Shark", "Lemon Shark", "Blacktip Reef Shark", "Blue Shark", "Basking Shark"],
+          rare: ["Goblin Shark", "Thresher Shark", "Sand Tiger Shark", "Zebra Shark", "Leopard Shark", "Wobbegong", "Angel Shark"],
+          deepcut: ["Greenland Shark", "Megamouth Shark", "Frilled Shark", "Cookiecutter Shark", "Bonnethead", "Port Jackson Shark"],
+          squillion: ["Epaulette Shark", "Porbeagle", "Bramble Shark", "Pyjama Shark", "Horn Shark", "Lanternshark", "Ninja Lanternshark"]
+        }
+      },
+      {
+        category: "World Geography",
+        question: "Name an island nation (a sovereign country entirely on islands)",
+        tiers: {
+          plankton: ["Japan", "United Kingdom", "UK", "Australia", "Cuba", "Iceland", "New Zealand", "Madagascar", "Ireland"],
+          schooler: ["Philippines", "Indonesia", "Jamaica", "Sri Lanka", "Singapore", "Taiwan", "Bahamas", "Haiti", "Dominican Republic"],
+          rare: ["Fiji", "Maldives", "Malta", "Cyprus", "Barbados", "Trinidad and Tobago", "Bahrain", "Mauritius"],
+          deepcut: ["Seychelles", "Cape Verde", "Samoa", "Tonga", "Vanuatu", "Solomon Islands", "Palau", "Comoros", "Saint Lucia"],
+          squillion: ["Nauru", "Tuvalu", "Kiribati", "Marshall Islands", "Micronesia", "Sao Tome and Principe", "Antigua and Barbuda", "Dominica", "Grenada", "Saint Kitts and Nevis", "Saint Vincent and the Grenadines"]
+        }
+      },
+      {
+        category: "Music",
+        question: "Name a brass musical instrument",
+        tiers: {
+          plankton: ["Trumpet", "Trombone", "Tuba", "French Horn"],
+          schooler: ["Cornet", "Bugle", "Euphonium", "Baritone"],
+          rare: ["Flugelhorn", "Sousaphone", "Mellophone"],
+          deepcut: ["Tenor Horn", "Bass Trombone", "Piccolo Trumpet", "Cimbasso"],
+          squillion: ["Ophicleide", "Serpent", "Sackbut", "Wagner Tuba", "Natural Horn", "Alphorn", "Post Horn"]
+        }
+      },
+      {
+        category: "Paleontology",
+        question: "Name a genus of dinosaur",
+        tiers: {
+          plankton: ["Tyrannosaurus", "T-Rex", "Triceratops", "Velociraptor", "Stegosaurus", "Brachiosaurus", "Spinosaurus"],
+          schooler: ["Ankylosaurus", "Diplodocus", "Allosaurus", "Brontosaurus", "Parasaurolophus", "Iguanodon"],
+          rare: ["Carnotaurus", "Gallimimus", "Pachycephalosaurus", "Deinonychus", "Compsognathus", "Dilophosaurus", "Archaeopteryx"],
+          deepcut: ["Therizinosaurus", "Baryonyx", "Giganotosaurus", "Oviraptor", "Utahraptor", "Styracosaurus", "Corythosaurus", "Maiasaura"],
+          squillion: ["Microraptor", "Coelophysis", "Plateosaurus", "Kentrosaurus", "Protoceratops", "Troodon", "Albertosaurus", "Dreadnoughtus", "Argentinosaurus", "Yutyrannus"]
+        }
+      },
+      {
+        category: "Culinary",
+        question: "Name a culinary spice or dried herb",
+        tiers: {
+          plankton: ["Cinnamon", "Pepper", "Black Pepper", "Paprika", "Cumin", "Oregano", "Basil", "Garlic Powder", "Ginger", "Chili Powder"],
+          schooler: ["Turmeric", "Nutmeg", "Thyme", "Rosemary", "Cloves", "Cayenne", "Parsley", "Sage", "Dill", "Curry Powder"],
+          rare: ["Cardamom", "Saffron", "Coriander", "Fennel", "Anise", "Star Anise", "Allspice", "Mustard Seed", "Bay Leaf", "Tarragon"],
+          deepcut: ["Sumac", "Fenugreek", "Caraway", "Marjoram", "Chervil", "Lemongrass", "Wasabi", "Horseradish", "Mace"],
+          squillion: ["Asafoetida", "Garam Masala", "Za'atar", "Galangal", "Nigella", "Annatto", "Grains of Paradise", "Savory", "Lovage", "Mahlab"]
+        }
+      },
+      {
+        category: "Language & Linguistics",
+        question: "Name an official language of the United Nations",
+        tiers: {
+          plankton: ["English", "Spanish", "French", "Chinese", "Mandarin"],
+          schooler: ["Russian"],
+          rare: ["Arabic"],
+          deepcut: ["Arabic", "Russian"],
+          squillion: ["Arabic"]
+        }
+      },
+      {
+        category: "Physics",
+        question: "Name a subatomic or elementary particle",
+        tiers: {
+          plankton: ["Proton", "Neutron", "Electron", "Photon"],
+          schooler: ["Quark", "Neutrino", "Positron", "Higgs Boson"],
+          rare: ["Muon", "Gluon", "Boson", "Fermion", "Up Quark", "Down Quark"],
+          deepcut: ["Tau", "Pion", "Kaon", "Graviton", "Top Quark", "Bottom Quark", "Strange Quark", "Charm Quark"],
+          squillion: ["Tachyon", "Lepton", "Hadron", "Baryon", "Meson", "Antineutrino", "W Boson", "Z Boson", "Axion"]
+        }
+      },
+
+      // ===================== DAY 5 (8 ROUNDS) =====================
+      {
+        category: "US Geography",
+        question: "Name a U.S. state whose name starts with the letter 'M'",
+        tiers: {
+          plankton: ["Michigan", "Minnesota", "Missouri", "Maryland", "Massachusetts", "Maine"],
+          schooler: ["Mississippi", "Montana"],
+          rare: ["Montana", "Mississippi"],
+          deepcut: ["Montana"],
+          squillion: ["Montana"]
+        }
+      },
+      {
+        category: "Animals",
+        question: "Name a big cat or wild feline species",
+        tiers: {
+          plankton: ["Lion", "Tiger", "Leopard", "Cheetah", "Jaguar", "Panther", "Cougar", "Mountain Lion", "Puma"],
+          schooler: ["Snow Leopard", "Lynx", "Bobcat", "Ocelot"],
+          rare: ["Clouded Leopard", "Caracal", "Serval", "Wildcat"],
+          deepcut: ["Margay", "Jaguarundi", "Pallas's Cat", "Manul", "Sand Cat", "Fishing Cat"],
+          squillion: ["Kodkod", "Oncilla", "Iriomote Cat", "Marbled Cat", "Andean Mountain Cat", "Rusty-Spotted Cat", "Flat-Headed Cat", "Bay Cat"]
+        }
+      },
+      {
+        category: "Literature",
+        question: "Name a fictional wizard, witch, or sorcerer from books or film",
+        tiers: {
+          plankton: ["Harry Potter", "Gandalf", "Dumbledore", "Merlin", "Hermione Granger", "Voldemort", "Doctor Strange"],
+          schooler: ["Saruman", "Ron Weasley", "Severus Snape", "Maleficent", "Wicked Witch of the West", "Glinda", "Scarlet Witch"],
+          rare: ["Radagast", "Howl", "Yennefer", "Geralt", "Morgan le Fay", "Circe", "Prospero", "Rincewind"],
+          deepcut: ["Ged", "Sparrowhawk", "Raistlin Majere", "Elminster", "Sabrina Spellman", "Ursula", "Jafar"],
+          squillion: ["Allanon", "Belgarath", "Polgara", "Kelsier", "Kvothe", "Pug", "Schmendrick", "Taran", "Dallben"]
+        }
+      },
+      {
+        category: "Food & Drink",
+        question: "Name a type of nut or edible seed",
+        tiers: {
+          plankton: ["Peanut", "Almond", "Walnut", "Cashew", "Pistachio", "Pecan", "Hazelnut", "Sunflower Seed"],
+          schooler: ["Macadamia", "Brazil Nut", "Chestnut", "Pine Nut", "Pumpkin Seed", "Sesame Seed", "Chia Seed"],
+          rare: ["Flaxseed", "Hemp Seed", "Poppy Seed", "Acorn", "Coconut"],
+          deepcut: ["Kola Nut", "Water Chestnut", "Pili Nut", "Baru Nut", "Ginkgo Nut"],
+          squillion: ["Sacha Inchi", "Mongongo", "Bunya Nut", "Candle Nut", "Betel Nut", "Tiger Nut", "Marcona Almond"]
+        }
+      },
+      {
+        category: "World Geography",
+        question: "Name a major desert on Earth",
+        tiers: {
+          plankton: ["Sahara", "Gobi", "Mojave", "Arabian", "Antarctica", "Antarctic"],
+          schooler: ["Kalahari", "Atacama", "Sonoran", "Patagonian", "Arctic"],
+          rare: ["Namib", "Chihuahuan", "Great Basin", "Karakum", "Thar", "Great Victoria"],
+          deepcut: ["Taklamakan", "Kyzylkum", "Simpson", "Gibson", "Syrian", "Negev"],
+          squillion: ["Danakil", "Dasht-e Kavir", "Dasht-e Lut", "Registan", "Sechura", "Monte", "Chalbi", "Tanami"]
+        }
+      },
+      {
+        category: "Video Games",
+        question: "Name a classic arcade video game from the 1970s or 1980s",
+        tiers: {
+          plankton: ["Pac-Man", "Donkey Kong", "Space Invaders", "Tetris", "Galaga", "Pong", "Asteroids", "Frogger"],
+          schooler: ["Centipede", "Dig Dug", "Street Fighter", "Ms. Pac-Man", "Q*bert", "Contra", "Breakout", "Missile Command"],
+          rare: ["Joust", "Defender", "Robotron", "BurgerTime", "Tempest", "Tron", "Gauntlet", "Bubble Bobble", "Out Run"],
+          deepcut: ["Zaxxon", "Xevious", "Tapper", "Sinistar", "Berzerk", "Gyruss", "Paperboy", "Dragon's Lair", "Arkanoid"],
+          squillion: ["Polybius", "Mappy", "Elevator Action", "Karate Champ", "Time Pilot", "1942", "Moon Patrol", "Pengo", "Track & Field"]
+        }
+      },
+      {
+        category: "Human Body",
+        question: "Name a muscle in the human body",
+        tiers: {
+          plankton: ["Bicep", "Biceps", "Tricep", "Triceps", "Abs", "Quadriceps", "Quads", "Hamstring", "Glutes", "Calf", "Heart"],
+          schooler: ["Deltoid", "Pectoralis", "Pecs", "Latissimus Dorsi", "Lats", "Trapezius", "Traps", "Obliques"],
+          rare: ["Gastrocnemius", "Soleus", "Masseter", "Diaphragm", "Sartorius", "Rectus Abdominis", "Sternocleidomastoid"],
+          deepcut: ["Brachialis", "Brachioradialis", "Rhomboid", "Infraspinatus", "Supraspinatus", "Tibialis Anterior", "Psoas"],
+          squillion: ["Tensor Fasciae Latae", "Piriformis", "Levator Scapulae", "Serratus Anterior", "Coracobrachialis", "Gracilis", "Popliteus", "Stapedius"]
+        }
+      },
+      {
+        category: "Transportation",
+        question: "Name a type of watercraft or boat",
+        tiers: {
+          plankton: ["Yacht", "Canoe", "Kayak", "Sailboat", "Submarine", "Cruise Ship", "Ferry", "Speedboat", "Rowboat", "Raft"],
+          schooler: ["Catamaran", "Gondola", "Tugboat", "Barge", "Hovercraft", "Pontoon", "Jet Ski", "Dinghy"],
+          rare: ["Schooner", "Frigate", "Galleon", "Trawler", "Trimaran", "Skiff", "Houseboat", "Hydrofoil"],
+          deepcut: ["Caravel", "Clipper", "Brigantine", "Sloop", "Ketch", "Yawl", "Dhow", "Sampan", "Junk"],
+          squillion: ["Trireme", "Galley", "Coracle", "Umiak", "Outrigger", "Felucca", "Pirogue", "Barque", "Dreadnought", "Bathysphere"]
+        }
+      },
+
+      // ===================== DAY 6 (8 ROUNDS) =====================
+      {
+        category: "Internet & Gaming",
+        question: "What is a viral website?",
+        viralWebsitePrompt: true,
+        tiers: {
+          plankton: ["YouTube", "Google", "TikTok", "Instagram", "Facebook", "Twitter", "X", "Reddit", "Wikipedia", "Amazon"],
+          schooler: ["Discord", "Twitch", "Netflix", "Spotify", "Roblox", "Pinterest", "LinkedIn", "Snapchat"],
+          rare: ["Newgrounds", "Coolmath Games", "Neopets", "Club Penguin", "Archive.org", "Wayback Machine", "Sporcle"],
+          deepcut: ["StumbleUpon", "Homestar Runner", "YTMND", "GeoCities", "Kongregate", "Miniclip", "Addicting Games"],
+          squillion: ["Bryrewood SMP"]
+        },
+        aliases: {
+          "bryrewood": "Bryrewood SMP",
+          "bryrewoodsmp": "Bryrewood SMP",
+          "briarwood smp": "Bryrewood SMP",
+          "briarwood": "Bryrewood SMP"
+        }
+      },
+      {
+        category: "World Geography",
+        question: "Name a river that flows through Europe",
+        tiers: {
+          plankton: ["Thames", "Seine", "Danube", "Rhine", "Volga"],
+          schooler: ["Tiber", "Loire", "Elbe", "Po", "Douro", "Tagus"],
+          rare: ["Vistula", "Oder", "Dnieper", "Don", "Shannon", "Rhone", "Ebro"],
+          deepcut: ["Main", "Moselle", "Inn", "Sava", "Tisza", "Daugava", "Neman", "Garonne"],
+          squillion: ["Guadalquivir", "Meuse", "Scheldt", "Weser", "Spree", "Vltava", "Liffey", "Clyde", "Severn", "Arno"]
+        }
+      },
+      {
+        category: "Animals",
+        question: "Name an amphibian species or group",
+        tiers: {
+          plankton: ["Frog", "Toad", "Salamander", "Newt"],
+          schooler: ["Axolotl", "Bullfrog", "Tree Frog", "Poison Dart Frog", "Tadpole"],
+          rare: ["Hellbender", "Caecilian", "Mudpuppy", "Glass Frog", "Goliath Frog"],
+          deepcut: ["Olm", "Siren", "Amphiuma", "Fire Salamander", "Tiger Salamander", "Surinam Toad"],
+          squillion: ["Chinese Giant Salamander", "Paedophryne Amauensis", "Purple Frog", "Budgett's Frog", "Boreal Toad", "Natterjack Toad", "Proteus"]
+        }
+      },
+      {
+        category: "Typography & Symbols",
+        question: "Name a Greek letter",
+        tiers: {
+          plankton: ["Alpha", "Beta", "Gamma", "Delta", "Omega", "Pi", "Sigma", "Theta"],
+          schooler: ["Epsilon", "Zeta", "Lambda", "Mu", "Rho", "Tau", "Phi", "Psi"],
+          rare: ["Eta", "Iota", "Kappa", "Nu", "Omicron", "Chi"],
+          deepcut: ["Xi", "Upsilon"],
+          squillion: ["Digamma", "Stigma", "Heta", "San", "Koppa", "Sampi", "Sho"]
+        }
+      },
+      {
+        category: "Architecture",
+        question: "Name a famous bridge around the world",
+        tiers: {
+          plankton: ["Golden Gate Bridge", "Brooklyn Bridge", "London Bridge", "Tower Bridge"],
+          schooler: ["Sydney Harbour Bridge", "George Washington Bridge", "Mackinac Bridge", "Chesapeake Bay Bridge"],
+          rare: ["Ponte Vecchio", "Rialto Bridge", "Millau Viaduct", "Akashi Kaikyo Bridge", "Forth Bridge", "Charles Bridge"],
+          deepcut: ["Bosphorus Bridge", "Oresund Bridge", "Verrazzano-Narrows Bridge", "Clifton Suspension Bridge", "Chain Bridge"],
+          squillion: ["Pont du Gard", "Kapellbrucke", "Stari Most", "Iron Bridge", "Ponte Sant'Angelo", "Danyang-Kunshan Grand Bridge"]
+        }
+      },
+      {
+        category: "Anatomy & Senses",
+        question: "Name a part of the human eye",
+        tiers: {
+          plankton: ["Pupil", "Iris", "Cornea", "Retina", "Lens", "Eyelid", "Eyelash"],
+          schooler: ["Optic Nerve", "Sclera", "Tear Duct"],
+          rare: ["Macula", "Fovea", "Conjunctiva", "Vitreous Humor", "Aqueous Humor"],
+          deepcut: ["Choroid", "Ciliary Body", "Zonules", "Anterior Chamber", "Rods", "Cones"],
+          squillion: ["Tapetum Lucidum", "Canthus", "Lacrimal Caruncle", "Trabecular Meshwork", "Canal of Schlemm", "Uvea", "Ora Serrata"]
+        }
+      },
+      {
+        category: "Games & Hobbies",
+        question: "Name a classic board game",
+        tiers: {
+          plankton: ["Monopoly", "Chess", "Checkers", "Scrabble", "Clue", "Risk", "Battleship", "Candy Land", "Uno"],
+          schooler: ["Catan", "Settlers of Catan", "Ticket to Ride", "Connect Four", "Operation", "Life", "The Game of Life", "Sorry", "Trouble", "Jenga"],
+          rare: ["Pandemic", "Carcassonne", "Stratego", "Othello", "Backgammon", "Go", "Mahjong", "Codenames", "Yahtzee"],
+          deepcut: ["Axis & Allies", "Diplomacy", "Dominion", "7 Wonders", "Azul", "Splendor", "Agricola", "Terraforming Mars"],
+          squillion: ["Twilight Imperium", "Gloomhaven", "Mancala", "Parcheesi", "Shogi", "Xiangqi", "Hnefatafl", "Senet", "Ur", "Royal Game of Ur"]
+        }
+      },
+      {
+        category: "Earth & Geology",
+        question: "Name a type of rock or geological formation",
+        tiers: {
+          plankton: ["Granite", "Limestone", "Sandstone", "Marble", "Obsidian", "Lava", "Magma", "Slate"],
+          schooler: ["Basalt", "Quartz", "Shale", "Pumice", "Chalk", "Coal", "Stalactite", "Stalagmite"],
+          rare: ["Gneiss", "Schist", "Quartzite", "Sandstone", "Flint", "Conglomerate", "Travertine", "Gypsum"],
+          deepcut: ["Andesite", "Rhyolite", "Diorite", "Gabbro", "Dolomite", "Breccia", "Siltstone", "Mudstone"],
+          squillion: ["Kimberlite", "Pegmatite", "Komatiite", "Tuff", "Scoria", "Peridotite", "Eclogite", "Migmatite", "Oolite", "Chert"]
+        }
+      }
+    ];
+
+    // =========================================================================
+    // 3. RARITY TIER CONFIGURATION
+    // =========================================================================
+    const TIER_CONFIG = {
+      plankton: {
+        key: "plankton",
+        label: "Plankton",
+        emoji: "🦠",
+        depth: 150,
+        points: 15,
+        badgeClass: "bg-slate-800/90 border border-slate-400/50 text-slate-200",
+        pillClass: "bg-slate-500"
+      },
+      schooler: {
+        key: "schooler",
+        label: "Schooler",
+        emoji: "🐟",
+        depth: 350,
+        points: 35,
+        badgeClass: "bg-sky-900/90 border border-sky-400/55 text-sky-200",
+        pillClass: "bg-sky-400"
+      },
+      rare: {
+        key: "rare",
+        label: "Rare",
+        emoji: "🪼",
+        depth: 600,
+        points: 60,
+        badgeClass: "bg-emerald-900/90 border border-emerald-400/60 text-emerald-200",
+        pillClass: "bg-emerald-400"
+      },
+      deepcut: {
+        key: "deepcut",
+        label: "Deep Cut",
+        emoji: "🦑",
+        depth: 850,
+        points: 85,
+        badgeClass: "bg-amber-900/90 border border-amber-400/65 text-amber-200",
+        pillClass: "bg-amber-400"
+      },
+      squillion: {
+        key: "squillion",
+        label: "One in a Squillion",
+        emoji: "👑",
+        depth: 1000,
+        points: 100,
+        badgeClass: "bg-gradient-to-r from-fuchsia-600/90 to-indigo-600/90 border border-fuchsia-300/75 text-white shadow-[0_0_20px_rgba(217,70,239,0.5)]",
+        pillClass: "bg-fuchsia-400"
+      },
+      timeout: {
+        key: "timeout",
+        label: "Surfaced (Timeout)",
+        emoji: "🫧",
+        depth: 0,
+        points: 0,
+        badgeClass: "bg-rose-950/90 border border-rose-400/50 text-rose-200",
+        pillClass: "bg-rose-500"
+      }
+    };
+
+    // =========================================================================
+    // 4. WEB AUDIO UNDERWATER SOUND SYNTHESIZER
+    // =========================================================================
+    class OceanAudioEngine {
+      constructor() {
+        this.ctx = null;
+        this.muted = false;
+      }
+
+      ensureContext() {
+        if (!this.ctx && !this.muted) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          if (AudioCtx) this.ctx = new AudioCtx();
+        }
+        if (this.ctx && this.ctx.state === "suspended") {
+          this.ctx.resume().catch(() => {});
+        }
+      }
+
+      playBubble() {
+        if (this.muted) return;
+        this.ensureContext();
+        if (!this.ctx) return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = "sine";
+        osc.frequency.setValueAtTime(340, now);
+        osc.frequency.exponentialRampToValueAtTime(780, now + 0.14);
+
+        gain.gain.setValueAtTime(0.08, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.15);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.16);
+      }
+
+      playError() {
+        if (this.muted) return;
+        this.ensureContext();
+        if (!this.ctx) return;
+
+        const now = this.ctx.currentTime;
+        const osc = this.ctx.createOscillator();
+        const gain = this.ctx.createGain();
+        osc.type = "triangle";
+        osc.frequency.setValueAtTime(190, now);
+        osc.frequency.linearRampToValueAtTime(125, now + 0.22);
+
+        gain.gain.setValueAtTime(0.11, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+
+        osc.connect(gain);
+        gain.connect(this.ctx.destination);
+        osc.start(now);
+        osc.stop(now + 0.25);
+      }
+
+      playDiveSuccess(tierKey) {
+        if (this.muted) return;
+        this.ensureContext();
+        if (!this.ctx) return;
+
+        const now = this.ctx.currentTime;
+        const notes =
+          tierKey === "squillion"
+            ? [523.25, 659.25, 783.99, 1046.5]
+            : tierKey === "deepcut"
+            ? [440, 554.37, 659.25]
+            : [392, 523.25];
+
+        notes.forEach((freq, idx) => {
+          const osc = this.ctx.createOscillator();
+          const gain = this.ctx.createGain();
+          osc.type = tierKey === "squillion" ? "triangle" : "sine";
+          const t = now + idx * 0.08;
+          osc.frequency.setValueAtTime(freq, t);
+          gain.gain.setValueAtTime(0.1, t);
+          gain.gain.exponentialRampToValueAtTime(0.001, t + 0.35);
+
+          osc.connect(gain);
+          gain.connect(this.ctx.destination);
+          osc.start(t);
+          osc.stop(t + 0.36);
+        });
+      }
+    }
+
+    const sfx = new OceanAudioEngine();
+
+    // =========================================================================
+    // 5. OCEAN CANVAS PARTICLE SYSTEM (BUBBLES & BIOLUMINESCENT PLANKTON)
+    // =========================================================================
+    const canvas = document.getElementById("ocean-canvas");
+    const ctx2d = canvas.getContext("2d");
+    let particles = [];
+    let currentOceanDepth = 0;
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+
+    function initParticles() {
+      particles = [];
+      const count = Math.min(65, Math.floor(window.innerWidth / 22));
+      for (let i = 0; i < count; i++) {
+        particles.push({
+          x: Math.random() * canvas.width,
+          y: Math.random() * canvas.height,
+          r: 1.5 + Math.random() * 3.8,
+          vy: -(0.25 + Math.random() * 0.75),
+          vx: (Math.random() - 0.5) * 0.35,
+          phase: Math.random() * Math.PI * 2
+        });
+      }
+    }
+
+    function animateParticles() {
+      ctx2d.clearRect(0, 0, canvas.width, canvas.height);
+      const isDeep = currentOceanDepth >= 1000;
+
+      for (const p of particles) {
+        p.x += p.vx + Math.sin(p.phase) * 0.18;
+        p.y += isDeep ? p.vy * 0.45 : p.vy;
+        p.phase += 0.02;
+
+        if (p.y < -10) {
+          p.y = canvas.height + 10;
+          p.x = Math.random() * canvas.width;
+        }
+        if (p.x < -10) p.x = canvas.width + 10;
+        if (p.x > canvas.width + 10) p.x = -10;
+
+        ctx2d.beginPath();
+        ctx2d.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+        if (isDeep) {
+          const glowAlpha = 0.35 + 0.35 * Math.sin(p.phase * 1.5);
+          ctx2d.fillStyle = `rgba(103, 232, 249, ${glowAlpha.toFixed(2)})`;
+        } else {
+          ctx2d.strokeStyle = "rgba(186, 230, 253, 0.32)";
+          ctx2d.lineWidth = 1.1;
+          ctx2d.stroke();
+          ctx2d.fillStyle = "rgba(224, 242, 254, 0.08)";
+        }
+        ctx2d.fill();
+      }
+      requestAnimationFrame(animateParticles);
+    }
+
+    window.addEventListener("resize", () => {
+      resizeCanvas();
+      initParticles();
+    });
+    resizeCanvas();
+    initParticles();
+    animateParticles();
+
+    function updateBathymetricTheme(depthMeters) {
+      currentOceanDepth = depthMeters;
+      const root = document.documentElement;
+      const sunRays = document.getElementById("sun-rays");
+      const zoneLabel = document.getElementById("hud-zone-label");
+
+      if (depthMeters < 200) {
+        root.style.setProperty("--ocean-top", "#075985");
+        root.style.setProperty("--ocean-mid", "#0c4a6e");
+        root.style.setProperty("--ocean-bot", "#082f49");
+        sunRays.style.opacity = "1";
+        if (zoneLabel) zoneLabel.textContent = "☀️ Sunlight Zone (0–200m)";
+      } else if (depthMeters < 1000) {
+        root.style.setProperty("--ocean-top", "#0c4a6e");
+        root.style.setProperty("--ocean-mid", "#1e3a8a");
+        root.style.setProperty("--ocean-bot", "#0f172a");
+        sunRays.style.opacity = "0.45";
+        if (zoneLabel) zoneLabel.textContent = " twilight Zone (200–1,000m)";
+        if (zoneLabel) zoneLabel.textContent = "🌗 Twilight Zone (200–1,000m)";
+      } else if (depthMeters < 4000) {
+        root.style.setProperty("--ocean-top", "#0f172a");
+        root.style.setProperty("--ocean-mid", "#1e1b4b");
+        root.style.setProperty("--ocean-bot", "#090d16");
+        sunRays.style.opacity = "0.12";
+        if (zoneLabel) zoneLabel.textContent = "🌑 Midnight Zone (1,000–4,000m)";
+      } else if (depthMeters < 6000) {
+        root.style.setProperty("--ocean-top", "#090d16");
+        root.style.setProperty("--ocean-mid", "#170f2e");
+        root.style.setProperty("--ocean-bot", "#04060c");
+        sunRays.style.opacity = "0";
+        if (zoneLabel) zoneLabel.textContent = "🔮 Abyssal Zone (4,000–6,000m)";
+      } else {
+        root.style.setProperty("--ocean-top", "#05070e");
+        root.style.setProperty("--ocean-mid", "#1e0936");
+        root.style.setProperty("--ocean-bot", "#020308");
+        sunRays.style.opacity = "0";
+        if (zoneLabel) zoneLabel.textContent = "👑 Hadal Trench (6,000m+)";
+      }
+    }
+
+    // =========================================================================
+    // 6. DATE, 7-DAY CYCLE & COUNTDOWN TIMER ENGINE
+    // =========================================================================
+    function getUtcDateKey(dateObj = new Date()) {
+      const y = dateObj.getUTCFullYear();
+      const m = String(dateObj.getUTCMonth() + 1).padStart(2, "0");
+      const d = String(dateObj.getUTCDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    // Deterministic 7-day cycle index (0..6) repeating strictly every 7 days
+    function getSevenDayCycleIndex(dateObj = new Date()) {
+      const epochDay = Math.floor(dateObj.getTime() / 86400000);
+      return ((epochDay % 7) + 7) % 7;
+    }
+
+    // Seeded pseudo-random shuffle so daily questions are randomized per cycle day
+    // while remaining identical for everyone on that day and repeating every 7 days
+    function seededShuffle(items, seed) {
+      const arr = [...items];
+      let s = (seed + 1) * 2654435761;
+      for (let i = arr.length - 1; i > 0; i--) {
+        s = (s * 1664525 + 1013904223) >>> 0;
+        const j = s % (i + 1);
+        [arr[i], arr[j]] = [arr[j], arr[i]];
+      }
+      return arr;
+    }
+
+    function getQuestionsForCycleDay(cycleDay) {
+      const startIdx = cycleDay * 8;
+      const slice = QUESTION_BANK_56.slice(startIdx, startIdx + 8);
+      return seededShuffle(slice, cycleDay);
+    }
+
+    function getPracticeQuestions() {
+      const shuffled = [...QUESTION_BANK_56].sort(() => Math.random() - 0.5);
+      return shuffled.slice(0, 8);
+    }
+
+    function formatTimeUntilNextUtcMidnight() {
+      const now = new Date();
+      const nextMidnight = Date.UTC(
+        now.getUTCFullYear(),
+        now.getUTCMonth(),
+        now.getUTCDate() + 1,
+        0, 0, 0
+      );
+      const diffMs = Math.max(0, nextMidnight - now.getTime());
+      const hrs = String(Math.floor(diffMs / 3600000)).padStart(2, "0");
+      const mins = String(Math.floor((diffMs % 3600000) / 60000)).padStart(2, "0");
+      const secs = String(Math.floor((diffMs % 60000) / 1000)).padStart(2, "0");
+      return `${hrs}:${mins}:${secs}`;
+    }
+
+    let lastKnownUtcDateKey = getUtcDateKey();
+
+    function startCountdownLoop() {
+      const tick = () => {
+        const currentKey = getUtcDateKey();
+        if (currentKey !== lastKnownUtcDateKey) {
+          lastKnownUtcDateKey = currentKey;
+          refreshDailyLockUI();
+          showToast("🌊", "A new EGvillian_yt's daily challenge has unlocked!");
+        }
+
+        const timeStr = formatTimeUntilNextUtcMidnight();
+        const cycleIdx = getSevenDayCycleIndex();
+
+        const elHeader = document.getElementById("header-countdown-timer");
+        const elStart = document.getElementById("start-countdown-timer");
+        const elLocked = document.getElementById("locked-countdown-timer");
+        const elLb = document.getElementById("lb-countdown-timer");
+        const elEnd = document.getElementById("end-countdown-timer");
+        const elCycle = document.getElementById("start-cycle-label");
+
+        if (elHeader) elHeader.textContent = timeStr;
+        if (elStart) elStart.textContent = timeStr;
+        if (elLocked) elLocked.textContent = timeStr;
+        if (elLb) elLb.textContent = timeStr;
+        if (elEnd) elEnd.textContent = timeStr;
+        if (elCycle) elCycle.textContent = `CYCLE DAY ${cycleIdx + 1}/7 · 8 ROUNDS`;
+      };
+
+      tick();
+      setInterval(tick, 1000);
+    }
+
+    // =========================================================================
+    // 7. FIREBASE FIRESTORE PERSISTENCE & "MOST DEPTH" LEADERBOARD
+    // =========================================================================
+    const appId = typeof __app_id !== "undefined" ? __app_id : "egvillian-daily-challenge";
+    let db = null;
+    let auth = null;
+    let currentUser = null;
+    let currentUserId = "local_" + Math.random().toString(36).slice(2, 10);
+
+    // In-memory state (never localStorage)
+    let playerUsername = "";
+    let playerHighestDepth = 0;
+    const completedDailyRuns = {}; // keyed by UTC YYYY-MM-DD
+
+    let liveLeaderboardEntries = [];
+
+    async function initFirebaseAndProfile() {
+      try {
+        if (typeof __firebase_config !== "undefined" && __firebase_config) {
+          const firebaseConfig = JSON.parse(__firebase_config);
+          const app = initializeApp(firebaseConfig);
+          auth = getAuth(app);
+          db = getFirestore(app);
+
+          if (typeof __initial_auth_token !== "undefined" && __initial_auth_token) {
+            const cred = await signInWithCustomToken(auth, __initial_auth_token);
+            currentUser = cred.user;
+          } else {
+            const cred = await signInAnonymously(auth);
+            currentUser = cred.user;
+          }
+
+          if (currentUser && currentUser.uid) {
+            currentUserId = currentUser.uid;
+          }
+
+          // Load user's private profile (username, highestDepth, today's daily attempt)
+          if (currentUser) {
+            const userDocRef = doc(db, "artifacts", appId, "users", currentUserId, "profile", "state");
+            const snap = await getDoc(userDocRef);
+            if (snap.exists()) {
+              const data = snap.data();
+              if (data.username && isLeaderboardEligibleUsername(data.username)) {
+                playerUsername = data.username.trim();
+              }
+              if (typeof data.highestDepth === "number") playerHighestDepth = data.highestDepth;
+              if (data.completedDailyRuns && typeof data.completedDailyRuns === "object") {
+                Object.assign(completedDailyRuns, data.completedDailyRuns);
+              }
+            }
+
+            // Subscribe to public "Most depth" leaderboard collection (real users with valid usernames only)
+            const lbColRef = collection(db, "artifacts", appId, "public", "data", "most_depth_leaderboard");
+            onSnapshot(
+              lbColRef,
+              (snapshot) => {
+                const mergedMap = new Map();
+                snapshot.forEach((docSnap) => {
+                  const d = docSnap.data();
+                  if (
+                    d &&
+                    typeof d.username === "string" &&
+                    isLeaderboardEligibleUsername(d.username) &&
+                    typeof d.highestDepth === "number"
+                  ) {
+                    mergedMap.set(docSnap.id, {
+                      userId: docSnap.id,
+                      username: d.username.trim(),
+                      highestDepth: d.highestDepth
+                    });
+                  }
+                });
+                if (isLeaderboardEligibleUsername(playerUsername)) {
+                  const existing = mergedMap.get(currentUserId);
+                  const best = Math.max(playerHighestDepth, existing ? existing.highestDepth : 0);
+                  mergedMap.set(currentUserId, {
+                    userId: currentUserId,
+                    username: playerUsername.trim(),
+                    highestDepth: best
+                  });
+                }
+                liveLeaderboardEntries = Array.from(mergedMap.values()).sort(
+                  (a, b) => b.highestDepth - a.highestDepth
+                );
+                renderLeaderboards();
+              },
+              (err) => {
+                console.warn("Leaderboard snapshot listener warning:", err);
+              }
+            );
+          }
+        }
+      } catch (err) {
+        console.warn("Running in single-session mode:", err);
+      }
+
+      updateUsernameUI();
+      refreshDailyLockUI();
+      renderLeaderboards();
+
+      // Prompt user for a valid in-game username on initial load if not yet set
+      if (!playerUsername) {
+        openUsernameModal(false);
+      }
+    }
+
+    async function savePlayerStateToCloud() {
+      const hasValidUsername = isLeaderboardEligibleUsername(playerUsername);
+
+      // Update in-memory leaderboard immediately only if user has set a valid username
+      if (hasValidUsername) {
+        const cleanName = playerUsername.trim();
+        const idx = liveLeaderboardEntries.findIndex((e) => e.userId === currentUserId);
+        if (idx >= 0) {
+          liveLeaderboardEntries[idx].username = cleanName;
+          liveLeaderboardEntries[idx].highestDepth = Math.max(
+            liveLeaderboardEntries[idx].highestDepth,
+            playerHighestDepth
+          );
+        } else {
+          liveLeaderboardEntries.push({
+            userId: currentUserId,
+            username: cleanName,
+            highestDepth: playerHighestDepth
+          });
+        }
+        liveLeaderboardEntries.sort((a, b) => b.highestDepth - a.highestDepth);
+        renderLeaderboards();
+      }
+
+      if (!db || !currentUser) return;
+      try {
+        const userDocRef = doc(db, "artifacts", appId, "users", currentUserId, "profile", "state");
+        await setDoc(
+          userDocRef,
+          {
+            username: hasValidUsername ? playerUsername.trim() : "",
+            highestDepth: playerHighestDepth,
+            completedDailyRuns
+          },
+          { merge: true }
+        );
+
+        if (hasValidUsername) {
+          const lbDocRef = doc(db, "artifacts", appId, "public", "data", "most_depth_leaderboard", currentUserId);
+          await setDoc(
+            lbDocRef,
+            {
+              username: playerUsername.trim(),
+              highestDepth: playerHighestDepth,
+              updatedAt: Date.now()
+            },
+            { merge: true }
+          );
+        }
+      } catch (err) {
+        console.warn("Cloud save error:", err);
+      }
+    }
+
+    // =========================================================================
+    // 8. FUZZY MATCHING & ANSWER EVALUATION ENGINE
+    // =========================================================================
+    function cleanAnswerString(str) {
+      return (str || "")
+        .toLowerCase()
+        .trim()
+        .replace(/^(the|a|an)\s+/i, "")
+        .replace(/['’".!?-]/g, "")
+        .replace(/\s+/g, " ");
+    }
+
+    function levenshteinDistance(a, b) {
+      const m = a.length;
+      const n = b.length;
+      const dp = Array.from({ length: m + 1 }, () => new Array(n + 1).fill(0));
+      for (let i = 0; i <= m; i++) dp[i][0] = i;
+      for (let j = 0; j <= n; j++) dp[0][j] = j;
+      for (let i = 1; i <= m; i++) {
+        for (let j = 1; j <= n; j++) {
+          const cost = a[i - 1] === b[j - 1] ? 0 : 1;
+          dp[i][j] = Math.min(
+            dp[i - 1][j] + 1,
+            dp[i][j - 1] + 1,
+            dp[i - 1][j - 1] + cost
+          );
+        }
+      }
+      return dp[m][n];
+    }
+
+    function evaluateAnswerForPrompt(promptObj, rawInput) {
+      const trimmed = (rawInput || "").trim();
+      if (!trimmed) return { status: "empty" };
+
+      const normalizedInput = cleanAnswerString(trimmed);
+
+      // Check aliases first
+      if (promptObj.aliases) {
+        for (const [aliasKey, canonical] of Object.entries(promptObj.aliases)) {
+          if (cleanAnswerString(aliasKey) === normalizedInput) {
+            return findExactTierMatch(promptObj, canonical);
+          }
+        }
+      }
+
+      // Check exact match across tiers (prioritize highest rarity if listed in multiple)
+      const exactResult = findExactTierMatch(promptObj, trimmed);
+      if (exactResult) return exactResult;
+
+      // Fuzzy spelling suggestion check
+      let bestCandidate = null;
+      let bestDistance = Infinity;
+      const tierOrder = ["squillion", "deepcut", "rare", "schooler", "plankton"];
+
+      for (const tierKey of tierOrder) {
+        const list = promptObj.tiers[tierKey] || [];
+        for (const ans of list) {
+          const normAns = cleanAnswerString(ans);
+          if (Math.abs(normAns.length - normalizedInput.length) > 3) continue;
+          const dist = levenshteinDistance(normalizedInput, normAns);
+          const maxAllowed = normAns.length >= 7 ? 2 : 1;
+          if (dist <= maxAllowed && dist < bestDistance) {
+            bestDistance = dist;
+            bestCandidate = ans;
+          }
+        }
+      }
+
+      if (bestCandidate) {
+        return { status: "suggestion", suggestion: bestCandidate };
+      }
+
+      return { status: "invalid" };
+    }
+
+    function findExactTierMatch(promptObj, candidateText) {
+      const normCandidate = cleanAnswerString(candidateText);
+      const tierOrder = ["squillion", "deepcut", "rare", "schooler", "plankton"];
+
+      for (const tierKey of tierOrder) {
+        const list = promptObj.tiers[tierKey] || [];
+        for (const ans of list) {
+          if (cleanAnswerString(ans) === normCandidate) {
+            const isBryrewood =
+              (promptObj.viralWebsitePrompt ||
+                promptObj.question.toLowerCase().includes("what is a viral website")) &&
+              cleanAnswerString(ans) === "bryrewood smp";
+
+            return {
+              status: "matched",
+              canonicalAnswer: ans,
+              tier: TIER_CONFIG[tierKey],
+              isBryrewoodSpecial: isBryrewood
+            };
+          }
+        }
+      }
+      return null;
+    }
+
+    // =========================================================================
+    // 9. GAMEPLAY STATE MACHINE (8 ROUNDS PER CHALLENGE)
+    // =========================================================================
+    const TOTAL_ROUNDS = 8;
+    const ROUND_SECONDS = 35;
+
+    let activeGame = null;
+    let roundTimerInterval = null;
+    let pendingSuggestion = null;
+
+    function startNewChallenge(mode) {
+      if (!playerUsername) {
+        openUsernameModal(true, () => startNewChallenge(mode));
+        return;
+      }
+
+      const todayKey = getUtcDateKey();
+      if (mode === "daily" && completedDailyRuns[todayKey]) {
+        showToast("🔒", "You already used your 1 daily try today! Come back after reset.");
+        refreshDailyLockUI();
+        return;
+      }
+
+      const cycleDay = getSevenDayCycleIndex();
+      const questions = mode === "daily" ? getQuestionsForCycleDay(cycleDay) : getPracticeQuestions();
+
+      activeGame = {
+        mode,
+        dateKey: todayKey,
+        cycleDay,
+        questions,
+        roundIndex: 0,
+        totalDepth: 0,
+        totalScore: 0,
+        history: [],
+        timeLeft: ROUND_SECONDS,
+        roundLocked: false
+      };
+
+      updateBathymetricTheme(0);
+      showScreen("screen-game");
+      renderCurrentRound();
+    }
+
+    function renderCurrentRound() {
+      clearInterval(roundTimerInterval);
+      pendingSuggestion = null;
+
+      const q = activeGame.questions[activeGame.roundIndex];
+      activeGame.timeLeft = ROUND_SECONDS;
+      activeGame.roundLocked = false;
+
+      // Update HUD
+      document.getElementById("hud-round").textContent = String(activeGame.roundIndex + 1);
+      document.getElementById("hud-mode-label").textContent =
+        activeGame.mode === "daily"
+          ? "EGVILLIAN_YT'S DAILY CHALLENGE"
+          : "PRACTICE DIVE (8 ROUNDS)";
+      document.getElementById("hud-depth").textContent = activeGame.totalDepth.toLocaleString();
+      document.getElementById("hud-points-label").textContent = `${activeGame.totalScore} / 800 PTS`;
+
+      const pct = Math.min(100, Math.max(2, (activeGame.totalDepth / 8000) * 100));
+      document.getElementById("depth-progress-bar").style.width = `${pct}%`;
+
+      renderRoundProgressPills();
+
+      // Show question card, hide round result card
+      document.getElementById("question-panel").classList.remove("hidden");
+      document.getElementById("round-result-panel").classList.add("hidden");
+
+      document.getElementById("question-category").textContent = q.category;
+      document.getElementById("question-text").textContent = q.question;
+
+      const inputEl = document.getElementById("answer-input");
+      inputEl.value = "";
+      inputEl.disabled = false;
+      hideFeedback();
+      setTimeout(() => inputEl.focus(), 50);
+
+      // Start countdown timer
+      updateTimerDisplay();
+      roundTimerInterval = setInterval(() => {
+        if (!activeGame || activeGame.roundLocked) return;
+        activeGame.timeLeft -= 1;
+        updateTimerDisplay();
+
+        if (activeGame.timeLeft <= 0) {
+          clearInterval(roundTimerInterval);
+          handleRoundTimeout();
+        }
+      }, 1000);
+    }
+
+    function updateTimerDisplay() {
+      const timerEl = document.getElementById("hud-timer");
+      const boxEl = document.getElementById("hud-timer-box");
+      timerEl.textContent = String(Math.max(0, activeGame.timeLeft));
+
+      if (activeGame.timeLeft <= 8) {
+        boxEl.classList.remove("border-cyan-400/40");
+        boxEl.classList.add("border-rose-500", "bg-rose-950/80");
+        timerEl.classList.add("text-rose-300");
+      } else {
+        boxEl.classList.add("border-cyan-400/40");
+        boxEl.classList.remove("border-rose-500", "bg-rose-950/80");
+        timerEl.classList.remove("text-rose-300");
+      }
+    }
+
+    function renderRoundProgressPills() {
+      const row = document.getElementById("round-dots-row");
+      row.innerHTML = "";
+      for (let i = 0; i < TOTAL_ROUNDS; i++) {
+        const pill = document.createElement("div");
+        const rec = activeGame.history[i];
+        if (rec) {
+          pill.className = `h-2 rounded-full ${rec.tier.pillClass} transition-all`;
+        } else if (i === activeGame.roundIndex) {
+          pill.className = "h-2 rounded-full bg-cyan-300 animate-pulse";
+        } else {
+          pill.className = "h-2 rounded-full bg-white/15";
+        }
+        row.appendChild(pill);
+      }
+    }
+
+    function handleAnswerSubmit(e) {
+      e.preventDefault();
+      if (!activeGame || activeGame.roundLocked) return;
+
+      const inputEl = document.getElementById("answer-input");
+      const rawVal = inputEl.value.trim();
+      if (!rawVal) return;
+
+      const currentQ = activeGame.questions[activeGame.roundIndex];
+      const evalResult = evaluateAnswerForPrompt(currentQ, rawVal);
+
+      if (evalResult.status === "matched") {
+        lockRoundSuccess(evalResult);
+      } else if (evalResult.status === "suggestion") {
+        pendingSuggestion = evalResult.suggestion;
+        sfx.playBubble();
+        showFeedback(
+          `Did you mean "${evalResult.suggestion}"?`,
+          "info",
+          true
+        );
+      } else {
+        sfx.playError();
+        inputEl.classList.remove("shake-error");
+        void inputEl.offsetWidth;
+        inputEl.classList.add("shake-error");
+        showFeedback(
+          "Not recognized for this prompt — try another valid answer!",
+          "error",
+          false
+        );
+      }
+    }
+
+    function handleRoundTimeout() {
+      if (!activeGame || activeGame.roundLocked) return;
+
+      // Auto-check if player typed a valid answer right as timer hit 0
+      const inputEl = document.getElementById("answer-input");
+      const rawVal = inputEl.value.trim();
+      const currentQ = activeGame.questions[activeGame.roundIndex];
+      if (rawVal) {
+        const evalResult = evaluateAnswerForPrompt(currentQ, rawVal);
+        if (evalResult.status === "matched") {
+          lockRoundSuccess(evalResult);
+          return;
+        }
+        if (evalResult.status === "suggestion") {
+          const matchedSug = findExactTierMatch(currentQ, evalResult.suggestion);
+          if (matchedSug) {
+            lockRoundSuccess(matchedSug);
+            return;
+          }
+        }
+      }
+
+      activeGame.roundLocked = true;
+      sfx.playError();
+
+      const record = {
+        question: currentQ.question,
+        userAnswer: rawVal ? `${rawVal} (Unconfirmed)` : "No Answer",
+        tier: TIER_CONFIG.timeout,
+        isBryrewoodSpecial: false,
+        promptObj: currentQ
+      };
+      activeGame.history.push(record);
+      showRoundResultCard(record);
+    }
+
+    function lockRoundSuccess(evalResult) {
+      clearInterval(roundTimerInterval);
+      activeGame.roundLocked = true;
+
+      const currentQ = activeGame.questions[activeGame.roundIndex];
+      activeGame.totalDepth += evalResult.tier.depth;
+      activeGame.totalScore += evalResult.tier.points;
+
+      // Trigger squid dive burst animation & sound
+      sfx.playDiveSuccess(evalResult.tier.key);
+      const squidSvg = document.getElementById("game-squid-svg");
+      squidSvg.classList.remove("squid-diving");
+      void squidSvg.offsetWidth;
+      squidSvg.classList.add("squid-diving");
+
+      updateBathymetricTheme(activeGame.totalDepth);
+
+      const record = {
+        question: currentQ.question,
+        userAnswer: evalResult.canonicalAnswer,
+        tier: evalResult.tier,
+        isBryrewoodSpecial: evalResult.isBryrewoodSpecial,
+        promptObj: currentQ
+      };
+      activeGame.history.push(record);
+      showRoundResultCard(record);
+    }
+
+    function showRoundResultCard(record) {
+      document.getElementById("hud-depth").textContent = activeGame.totalDepth.toLocaleString();
+      document.getElementById("hud-points-label").textContent = `${activeGame.totalScore} / 800 PTS`;
+      const pct = Math.min(100, Math.max(2, (activeGame.totalDepth / 8000) * 100));
+      document.getElementById("depth-progress-bar").style.width = `${pct}%`;
+      renderRoundProgressPills();
+
+      document.getElementById("question-panel").classList.add("hidden");
+      const resultPanel = document.getElementById("round-result-panel");
+      resultPanel.classList.remove("hidden");
+
+      document.getElementById("result-user-answer").textContent = record.userAnswer;
+      const badgeEl = document.getElementById("result-tier-badge");
+      badgeEl.className = `inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full font-display font-extrabold text-xs sm:text-sm uppercase tracking-wider ${record.tier.badgeClass}`;
+      badgeEl.textContent = `${record.tier.emoji} ${record.tier.label}`;
+
+      document.getElementById("result-depth-gained").textContent = `+${record.tier.depth.toLocaleString()}m (+${record.tier.points} pts)`;
+
+      // Toggle special Bryrewood SMP logo + "check this website out" card
+      const bryrewoodCard = document.getElementById("bryrewood-reward-card");
+      if (record.isBryrewoodSpecial) {
+        bryrewoodCard.classList.remove("hidden");
+      } else {
+        bryrewoodCard.classList.add("hidden");
+      }
+
+      // Render sample answers across rarity tiers
+      const examplesGrid = document.getElementById("result-examples-grid");
+      examplesGrid.innerHTML = "";
+      const sampleOrder = [
+        { key: "squillion", title: "👑 One in a Squillion (+1,000m)" },
+        { key: "deepcut", title: "🦑 Deep Cut (+850m)" },
+        { key: "rare", title: "🪼 Rare (+600m)" },
+        { key: "plankton", title: "🦠 Plankton (+150m)" }
+      ];
+
+      sampleOrder.forEach(({ key, title }) => {
+        const arr = record.promptObj.tiers[key] || [];
+        if (arr.length === 0) return;
+        const sampleWords = arr.slice(0, 3).join(", ");
+        const item = document.createElement("div");
+        item.className = "p-2.5 rounded-xl bg-white/5 border border-white/10";
+        item.innerHTML = `
+          <div class="font-mono-tech text-[10px] uppercase tracking-wider text-sky-300/80">${title}</div>
+          <div class="font-semibold text-white mt-0.5">${escapeHtml(sampleWords)}</div>
+        `;
+        examplesGrid.appendChild(item);
+      });
+
+      const nextBtn = document.getElementById("btn-next-round");
+      nextBtn.textContent =
+        activeGame.roundIndex + 1 >= TOTAL_ROUNDS
+          ? "FINISH DIVE & VIEW SCORECARD →"
+          : `NEXT ROUND (${activeGame.roundIndex + 2} / 8) →`;
+    }
+
+    function advanceRoundOrFinish() {
+      if (!activeGame) return;
+      if (activeGame.roundIndex + 1 < TOTAL_ROUNDS) {
+        activeGame.roundIndex += 1;
+        renderCurrentRound();
+      } else {
+        finishDiveChallenge();
+      }
+    }
+
+    async function finishDiveChallenge() {
+      clearInterval(roundTimerInterval);
+
+      const finalDepth = activeGame.totalDepth;
+      const finalScore = activeGame.totalScore;
+      const emojiStrip = activeGame.history.map((h) => h.tier.emoji).join("");
+
+      // Update highest depth if beaten
+      if (finalDepth > playerHighestDepth) {
+        playerHighestDepth = finalDepth;
+      }
+
+      // If this was EGvillian_yt's daily challenge, lock today's 1/1 attempt
+      if (activeGame.mode === "daily") {
+        completedDailyRuns[activeGame.dateKey] = {
+          dateKey: activeGame.dateKey,
+          cycleDay: activeGame.cycleDay,
+          totalDepth: finalDepth,
+          totalScore: finalScore,
+          emojiStrip,
+          history: activeGame.history.map((h) => ({
+            question: h.question,
+            userAnswer: h.userAnswer,
+            tierKey: h.tier.key,
+            isBryrewoodSpecial: h.isBryrewoodSpecial
+          }))
+        };
+      }
+
+      await savePlayerStateToCloud();
+      updateUsernameUI();
+      refreshDailyLockUI();
+
+      renderEndScreen({
+        mode: activeGame.mode,
+        totalDepth: finalDepth,
+        totalScore: finalScore,
+        emojiStrip,
+        history: activeGame.history
+      });
+      showScreen("screen-end");
+    }
+
+    function getDiverRankTitle(depth) {
+      if (depth >= 7000) return "Squillion Trench Sovereign";
+      if (depth >= 5500) return "Abyssal Leviathan";
+      if (depth >= 4000) return "Midnight Zone Explorer";
+      if (depth >= 2500) return "Twilight Navigator";
+      return "Sunlit Reef Diver";
+    }
+
+    function renderEndScreen(summary) {
+      document.getElementById("end-mode-badge").textContent =
+        summary.mode === "daily"
+          ? "EGVILLIAN_YT'S DAILY CHALLENGE · 1/1 ATTEMPT RECORDED"
+          : "PRACTICE DIVE · COMPLETE";
+
+      document.getElementById("end-rank-title").textContent = getDiverRankTitle(summary.totalDepth);
+      document.getElementById("end-username-label").textContent = playerUsername || "Diver";
+      document.getElementById("end-total-depth").textContent = summary.totalDepth.toLocaleString();
+      document.getElementById("end-total-score").textContent = String(summary.totalScore);
+      document.getElementById("end-emoji-strip").textContent = summary.emojiStrip;
+
+      const recapList = document.getElementById("end-recap-list");
+      recapList.innerHTML = "";
+
+      summary.history.forEach((item, idx) => {
+        const tier = item.tier || TIER_CONFIG[item.tierKey] || TIER_CONFIG.timeout;
+        const row = document.createElement("div");
+        row.className =
+          "p-3.5 rounded-2xl bg-slate-950/70 border border-white/10 flex flex-col sm:flex-row sm:items-center justify-between gap-2";
+
+        const bryrewoodNote = item.isBryrewoodSpecial
+          ? `<a href="https://rb.gy/81g56c" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 text-[11px] font-mono-tech text-emerald-300 underline mt-1">🌐 check this website out (Bryrewood SMP) ↗</a>`
+          : "";
+
+        row.innerHTML = `
+          <div>
+            <div class="text-[11px] font-mono-tech text-sky-300/75">ROUND ${idx + 1} · ${escapeHtml(item.question)}</div>
+            <div class="font-display font-bold text-base text-white mt-0.5">${escapeHtml(item.userAnswer)}</div>
+            ${bryrewoodNote}
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <span class="px-3 py-1 rounded-full text-xs font-display font-extrabold ${tier.badgeClass}">
+              ${tier.emoji} ${tier.label}
+            </span>
+            <span class="font-mono-tech font-extrabold text-sm text-cyan-300">+${tier.depth}m</span>
+          </div>
+        `;
+        recapList.appendChild(row);
+      });
+
+      // Store latest share text on button
+      const shareBtn = document.getElementById("btn-share-scorecard");
+      shareBtn.dataset.shareText =
+        `🦑 EGvillian_yt's daily challenge (${getUtcDateKey()})\n` +
+        `🤿 Diver: ${playerUsername}\n` +
+        `🌊 Depth: ${summary.totalDepth.toLocaleString()}m / 8,000m (${summary.totalScore}/800 pts)\n` +
+        `${summary.emojiStrip}`;
+    }
+
+    // =========================================================================
+    // 10. LEADERBOARD ("MOST DEPTH") & UI HELPERS
+    // =========================================================================
+    function renderLeaderboards() {
+      const inlineContainer = document.getElementById("inline-leaderboard-list");
+      const modalContainer = document.getElementById("modal-leaderboard-list");
+
+      // Strictly filter so only entries with valid, non-guest/non-anonymous usernames appear
+      const entries = liveLeaderboardEntries
+        .filter((entry) => entry && isLeaderboardEligibleUsername(entry.username))
+        .slice(0, 25);
+
+      const buildListHtml = (list, limit) => {
+        if (!list.length) {
+          return `
+            <div class="text-center py-8 px-4 rounded-2xl bg-slate-950/55 border border-white/10 space-y-1.5">
+              <div class="text-2xl">🌊</div>
+              <div class="font-display font-bold text-sm text-white">No divers on the board yet</div>
+              <div class="text-xs font-mono-tech text-sky-300/75">Set your username and complete a dive to claim #1 on Most depth!</div>
+            </div>
+          `;
+        }
+        return list
+          .slice(0, limit)
+          .map((entry, idx) => {
+            const rank = idx + 1;
+            const isCurrentUser = entry.userId === currentUserId;
+            const medal = rank === 1 ? "🥇" : rank === 2 ? "🥈" : rank === 3 ? "🥉" : `#${rank}`;
+            const rowStyle = isCurrentUser
+              ? "bg-cyan-500/20 border-cyan-300/60 shadow-[0_0_15px_rgba(34,211,238,0.2)]"
+              : rank === 1
+              ? "bg-amber-400/15 border-amber-300/40"
+              : "bg-slate-950/65 border-white/10";
+
+            return `
+              <div class="px-3.5 py-2.5 rounded-2xl border ${rowStyle} flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3 min-w-0">
+                  <span class="w-7 text-center font-mono-tech font-extrabold text-sm ${rank <= 3 ? "text-amber-300" : "text-sky-300/70"}">${medal}</span>
+                  <div class="truncate">
+                    <div class="font-display font-bold text-sm text-white truncate flex items-center gap-1.5">
+                      <span>${escapeHtml(entry.username)}</span>
+                      ${isCurrentUser ? '<span class="px-1.5 py-0.5 rounded bg-cyan-400 text-slate-950 font-mono-tech text-[9px] font-extrabold">YOU</span>' : ""}
+                    </div>
+                  </div>
+                </div>
+                <div class="font-mono-tech font-extrabold text-sm sm:text-base text-cyan-300 shrink-0">
+                  ${Number(entry.highestDepth || 0).toLocaleString()}m
+                </div>
+              </div>
+            `;
+          })
+          .join("");
+      };
+
+      if (inlineContainer) inlineContainer.innerHTML = buildListHtml(entries, 7);
+      if (modalContainer) modalContainer.innerHTML = buildListHtml(entries, 25);
+    }
+
+    function refreshDailyLockUI() {
+      const todayKey = getUtcDateKey();
+      const todayRecord = completedDailyRuns[todayKey];
+      const actionBox = document.getElementById("daily-action-box");
+      const lockedBox = document.getElementById("daily-locked-box");
+
+      if (todayRecord) {
+        actionBox.classList.add("hidden");
+        lockedBox.classList.remove("hidden");
+        document.getElementById("locked-today-depth").textContent = `${todayRecord.totalDepth.toLocaleString()}m`;
+        document.getElementById("locked-today-score").textContent = String(todayRecord.totalScore);
+      } else {
+        actionBox.classList.remove("hidden");
+        lockedBox.classList.add("hidden");
+      }
+    }
+
+    function updateUsernameUI() {
+      const label = playerUsername || "Set Name";
+      document.getElementById("header-username-text").textContent = label;
+      document.getElementById("start-username-display").textContent = playerUsername || "Unregistered Diver";
+      document.getElementById("start-personal-best").textContent = playerHighestDepth.toLocaleString();
+    }
+
+    let onUsernameSavedCallback = null;
+
+    function openUsernameModal(allowClose = true, callback = null) {
+      onUsernameSavedCallback = callback;
+      const modal = document.getElementById("username-modal");
+      const closeBtn = document.getElementById("btn-close-username-modal");
+      const input = document.getElementById("username-input");
+      const errEl = document.getElementById("username-error");
+
+      errEl.classList.add("hidden");
+      input.value = playerUsername || "";
+      if (allowClose && playerUsername) {
+        closeBtn.classList.remove("hidden");
+      } else {
+        closeBtn.classList.add("hidden");
+      }
+
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+      setTimeout(() => input.focus(), 50);
+    }
+
+    function closeUsernameModal() {
+      const modal = document.getElementById("username-modal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    function showScreen(screenId) {
+      ["screen-start", "screen-game", "screen-end"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (id === screenId) {
+          el.classList.remove("hidden");
+        } else {
+          el.classList.add("hidden");
+        }
+      });
+    }
+
+    function showFeedback(msg, type = "info", showUseBtn = false) {
+      const box = document.getElementById("feedback-box");
+      const textEl = document.getElementById("feedback-message");
+      const btn = document.getElementById("btn-accept-suggestion");
+
+      box.classList.remove(
+        "hidden",
+        "bg-rose-950/80",
+        "border-rose-400/45",
+        "text-rose-200",
+        "bg-cyan-950/80",
+        "border-cyan-400/45",
+        "text-cyan-200"
+      );
+
+      if (type === "error") {
+        box.classList.add("bg-rose-950/80", "border", "border-rose-400/45", "text-rose-200");
+      } else {
+        box.classList.add("bg-cyan-950/80", "border", "border-cyan-400/45", "text-cyan-200");
+      }
+
+      textEl.textContent = msg;
+      if (showUseBtn) {
+        btn.classList.remove("hidden");
+      } else {
+        btn.classList.add("hidden");
+      }
+    }
+
+    function hideFeedback() {
+      document.getElementById("feedback-box").classList.add("hidden");
+    }
+
+    let toastTimeout = null;
+    function showToast(icon, text) {
+      const banner = document.getElementById("toast-banner");
+      document.getElementById("toast-icon").textContent = icon;
+      document.getElementById("toast-text").textContent = text;
+      banner.classList.remove("opacity-0", "-translate-y-3");
+      banner.classList.add("opacity-100", "translate-y-0");
+
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.add("opacity-0", "-translate-y-3");
+        banner.classList.remove("opacity-100", "translate-y-0");
+      }, 3200);
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    // =========================================================================
+    // 11. EVENT LISTENERS & INITIALIZATION
+    // =========================================================================
+    document.getElementById("username-form").addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const input = document.getElementById("username-input");
+      const errEl = document.getElementById("username-error");
+      const check = validateUsername(input.value);
+
+      if (!check.valid) {
+        sfx.playError();
+        errEl.textContent = check.reason;
+        errEl.classList.remove("hidden");
+        input.classList.remove("shake-error");
+        void input.offsetWidth;
+        input.classList.add("shake-error");
+        return;
+      }
+
+      errEl.classList.add("hidden");
+      playerUsername = check.clean;
+      sfx.playBubble();
+      updateUsernameUI();
+      closeUsernameModal();
+      await savePlayerStateToCloud();
+      showToast("🤿", `Welcome aboard, ${playerUsername}!`);
+
+      if (typeof onUsernameSavedCallback === "function") {
+        const cb = onUsernameSavedCallback;
+        onUsernameSavedCallback = null;
+        cb();
+      }
+    });
+
+    document.getElementById("btn-close-username-modal").addEventListener("click", closeUsernameModal);
+    document.getElementById("btn-open-username").addEventListener("click", () => openUsernameModal(true));
+    document.getElementById("btn-edit-username-inline").addEventListener("click", () => openUsernameModal(true));
+
+    document.getElementById("btn-start-daily").addEventListener("click", () => startNewChallenge("daily"));
+    document.getElementById("btn-start-practice").addEventListener("click", () => startNewChallenge("practice"));
+
+    document.getElementById("btn-view-today-result").addEventListener("click", () => {
+      const todayRecord = completedDailyRuns[getUtcDateKey()];
+      if (!todayRecord) return;
+      renderEndScreen({
+        mode: "daily",
+        totalDepth: todayRecord.totalDepth,
+        totalScore: todayRecord.totalScore,
+        emojiStrip: todayRecord.emojiStrip,
+        history: todayRecord.history
+      });
+      showScreen("screen-end");
+    });
+
+    document.getElementById("answer-form").addEventListener("submit", handleAnswerSubmit);
+    document.getElementById("btn-accept-suggestion").addEventListener("click", () => {
+      if (!pendingSuggestion || !activeGame || activeGame.roundLocked) return;
+      const currentQ = activeGame.questions[activeGame.roundIndex];
+      const matched = findExactTierMatch(currentQ, pendingSuggestion);
+      if (matched) lockRoundSuccess(matched);
+    });
+
+    document.getElementById("btn-next-round").addEventListener("click", advanceRoundOrFinish);
+
+    document.getElementById("btn-logo-home").addEventListener("click", () => {
+      clearInterval(roundTimerInterval);
+      activeGame = null;
+      updateBathymetricTheme(0);
+      refreshDailyLockUI();
+      showScreen("screen-start");
+    });
+
+    document.getElementById("btn-end-home").addEventListener("click", () => {
+      updateBathymetricTheme(0);
+      refreshDailyLockUI();
+      showScreen("screen-start");
+    });
+
+    // Leaderboard modal triggers
+    const openLbModal = () => {
+      renderLeaderboards();
+      const m = document.getElementById("leaderboard-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    };
+    const closeLbModal = () => {
+      const m = document.getElementById("leaderboard-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    };
+
+    document.getElementById("btn-nav-leaderboard").addEventListener("click", openLbModal);
+    document.getElementById("btn-expand-leaderboard").addEventListener("click", openLbModal);
+    document.getElementById("btn-end-leaderboard").addEventListener("click", openLbModal);
+    document.getElementById("btn-close-leaderboard").addEventListener("click", closeLbModal);
+
+    // Help modal triggers
+    document.getElementById("btn-open-help").addEventListener("click", () => {
+      const m = document.getElementById("help-modal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    });
+    document.getElementById("btn-close-help").addEventListener("click", () => {
+      const m = document.getElementById("help-modal");
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    });
+
+    // Sound toggle
+    document.getElementById("btn-toggle-sound").addEventListener("click", (e) => {
+      sfx.muted = !sfx.muted;
+      e.currentTarget.textContent = sfx.muted ? "🔇" : "🔊";
+      if (!sfx.muted) sfx.playBubble();
+    });
+
+    // Share scorecard via clipboard
+    document.getElementById("btn-share-scorecard").addEventListener("click", (e) => {
+      const text = e.currentTarget.dataset.shareText || "EGvillian_yt's daily challenge";
+      const ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed";
+      ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand("copy");
+        showToast("📋", "Dive scorecard copied to clipboard!");
+      } catch (_) {
+        showToast("⚠️", "Could not copy scorecard.");
+      }
+      document.body.removeChild(ta);
+    });
+
+    // Boot application
+    startCountdownLoop();
+    initFirebaseAndProfile();
+  </script>
+</body>
+</html>
