@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EGvillian_yt's daily challenge — Deep-Sea Rare-Answer Game</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Space Grotesk, Plus Jakarta Sans & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --ocean-top: #075985;
+      --ocean-mid: #0c4a6e;
+      --ocean-bot: #082f49;
+      --accent-glow: rgba(56, 189, 248, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      min-height: 100vh;
+      color: #f0f9ff;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, var(--ocean-top) 0%, var(--ocean-mid) 52%, var(--ocean-bot) 100%);
+      transition: background 1.4s ease;
+    }
+
+    .font-display {
+      font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .font-mono-tech {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Animated ocean light rays at shallow depths */
+    #sun-rays {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 65% 45% at 22% -5%, rgba(125, 211, 252, 0.28) 0%, transparent 70%),
+        radial-gradient(ellipse 55% 40% at 78% -10%, rgba(56, 189, 248, 0.22) 0%, transparent 65%);
+      transition: opacity 1.2s ease;
+    }
+
+    /* Particle canvas for surface bubbles & abyssal bioluminescence */
+    #ocean-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    /* Glassmorphic underwater card styling */
+    .ocean-card {
+      background: rgba(7, 22, 42, 0.72);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(125, 211, 252, 0.22);
+      box-shadow: 0 20px 50px rgba(2, 8, 23, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .ocean-card-bright {
+      background: rgba(10, 32, 60, 0.84);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(56, 189, 248, 0.36);
+      box-shadow: 0 16px 40px rgba(2, 8, 23, 0.55), 0 0 28px var(--accent-glow);
+    }
+
+    /* Squid idle float & dive burst animations */
+    @keyframes squidFloat {
+      0%, 100% { transform: translateY(0px) rotate(-2deg); }
+      50% { transform: translateY(-9px) rotate(2deg); }
+    }
+
+    @keyframes squidTentacleWave {
+      0%, 100% { transform: skewX(0deg); }
+      50% { transform: skewX(5deg); }
+    }
+
+    @keyframes diveBurst {
+      0% { transform: translateY(0) scale(1); }
+      35% { transform: translateY(18px) scale(0.92, 1.12); }
+      100% { transform: translateY(0) scale(1); }
+    }
+
+    @keyframes pulseGlow {
+      0%, 100% { filter: drop-shadow(0 0 10px rgba(34, 211, 238, 0.65)); }
+      50% { filter: drop-shadow(0 0 22px rgba(168, 85, 247, 0.9)); }
+    }
+
+    @keyframes shakeHorizontal {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-8px); }
+      40% { transform: translateX(8px); }
+      60% { transform: translateX(-6px); }
+      80% { transform: translateX(6px); }
+    }
+
+    @keyframes cardPopIn {
+      0% { opacity: 0; transform: translateY(14px) scale(0.97); }
+      100% { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    @keyframes emeraldShimmer {
+      0%, 100% { box-shadow: 0 0 22px rgba(16, 185, 129, 0.35), inset 0 0 16px rgba(52, 211, 153, 0.14); }
+      50% { box-shadow: 0 0 38px rgba(52, 211, 153, 0.65), inset 0 0 24px rgba(110, 231, 183, 0.24); }
+    }
+
+    .squid-idle {
+      animation: squidFloat 3.4s ease-in-out infinite, pulseGlow 4s ease-in-out infinite;
+    }
+
+    .squid-diving {
+      animation: diveBurst 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .tentacles-wave {
+      transform-origin: top center;
+      animation: squidTentacleWave 2.2s ease-in-out infinite;
+    }
+
+    .shake-error {
+      animation: shakeHorizontal 0.42s ease-in-out;
+    }
+
+    .pop-in {
+      animation: cardPopIn 0.38s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    .bryrewood-spotlight {
+      animation: emeraldShimmer 2.8s ease-in-out infinite;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: rgba(2, 8, 23, 0.4);
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(56, 189, 248, 0.35);
+      border-radius: 999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-cyan-400 selection:text-slate-950">
+  <!-- Ambient ocean light rays & particle canvas -->
+  <div id="sun-rays"></div>
+  <canvas id="ocean-canvas"></canvas>
+
+  <!-- Toast notification banner -->
+  <div id="toast-banner" class="fixed top-4 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-3">
+    <div id="toast-inner" class="px-4 py-2.5 rounded-2xl bg-slate-900/95 border border-cyan-400/40 text-cyan-100 text-xs sm:text-sm font-semibold shadow-2xl flex items-center gap-2">
+      <span id="toast-icon">🫧</span>
+      <span id="toast-text">Notification</span>
+    </div>
+  </div>
+
+  <!-- Username Registration / Edit Modal -->
+  <div id="username-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-slate-950/85 backdrop-blur-md">
+    <div class="ocean-card-bright rounded-3xl max-w-md w-full p-6 sm:p-7 pop-in relative">
+      <div class="flex items-center justify-between mb-3">
+        <span class="px-3 py-1 rounded-full bg-cyan-400/15 border border-cyan-300/30 text-cyan-300 font-mono-tech text-[11px] uppercase tracking-wider">
+          Diver Identification
+        </span>
+        <button id="btn-close-username-modal" type="button" class="hidden w
